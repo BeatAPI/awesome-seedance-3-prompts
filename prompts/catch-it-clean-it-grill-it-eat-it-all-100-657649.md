@@ -1,6 +1,6 @@
 # catch it, clean it, grill it, eat it, all 100% AI with Seedance 2.5
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm"><img src="../assets/previews/catch-it-clean-it-grill-it-eat-it-all-100-657649.webp" alt="catch it, clean it, grill it, eat it, all 100% AI with Seedance 2.5" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/catch-it-clean-it-grill-it-eat-it-all-100-657649.webp" alt="catch it, clean it, grill it, eat it, all 100% AI with Seedance 2.5" width="720" /></a>
 
 ## Metadata
 

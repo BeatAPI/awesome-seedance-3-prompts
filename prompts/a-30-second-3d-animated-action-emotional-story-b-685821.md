@@ -1,6 +1,6 @@
 # A 30-second 3D animated action + emotional story built around
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm"><img src="../assets/previews/a-30-second-3d-animated-action-emotional-story-b-685821.webp" alt="A 30-second 3D animated action + emotional story built around" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-30-second-3d-animated-action-emotional-story-b-685821.webp" alt="A 30-second 3D animated action + emotional story built around" width="720" /></a>
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm"><img src="../assets/previews/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.webp" alt="A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.webp" alt="A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens" width="720" /></a>
 
 ## Metadata
 

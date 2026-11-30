@@ -2,7 +2,7 @@
 
 > 暗黑奇幻动画穿越片头
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm"><img src="../assets/previews/dark-fantasy-anime-flythrough-opening-591666.webp" alt="Dark-Fantasy Anime Flythrough Opening" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/dark-fantasy-anime-flythrough-opening-591666.webp" alt="Dark-Fantasy Anime Flythrough Opening" width="720" /></a>
 
 ## Metadata
 

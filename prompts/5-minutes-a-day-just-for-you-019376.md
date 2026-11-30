@@ -1,6 +1,6 @@
 # 5 minutes a day. Just for you.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm"><img src="../assets/previews/5-minutes-a-day-just-for-you-019376.webp" alt="5 minutes a day. Just for you." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/5-minutes-a-day-just-for-you-019376.webp" alt="5 minutes a day. Just for you." width="720" /></a>
 
 ## Metadata
 

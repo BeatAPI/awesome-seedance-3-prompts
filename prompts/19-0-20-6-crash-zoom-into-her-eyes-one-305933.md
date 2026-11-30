@@ -1,6 +1,6 @@
 # 19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm"><img src="../assets/previews/19-0-20-6-crash-zoom-into-her-eyes-one-305933.webp" alt="19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/19-0-20-6-crash-zoom-into-her-eyes-one-305933.webp" alt="19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre." width="720" /></a>
 
 ## Metadata
 

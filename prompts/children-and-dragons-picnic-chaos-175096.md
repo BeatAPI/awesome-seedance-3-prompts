@@ -2,7 +2,7 @@
 
 > 孩子与巨龙的野餐混战
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm"><img src="../assets/previews/children-and-dragons-picnic-chaos-175096.webp" alt="Children and Dragons Picnic Chaos" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/children-and-dragons-picnic-chaos-175096.webp" alt="Children and Dragons Picnic Chaos" width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 阿尔卑斯山过山车
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm"><img src="../assets/previews/alpine-roller-coaster-ride.webp" alt="Alpine Roller-Coaster Ride" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/alpine-roller-coaster-ride.webp" alt="Alpine Roller-Coaster Ride" width="720" /></a>
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Anime Film Study 040994
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm"><img src="../assets/previews/30-second-photorealistic-live-action-comedy-16-9-040994.webp" alt="Anime Film Study 040994" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-second-photorealistic-live-action-comedy-16-9-040994.webp" alt="Anime Film Study 040994" width="720" /></a>
 
 ## Metadata
 

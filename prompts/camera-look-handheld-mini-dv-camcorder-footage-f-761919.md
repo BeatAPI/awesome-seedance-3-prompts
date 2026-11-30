@@ -1,6 +1,6 @@
 # Product Commercial Study 761919
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm"><img src="../assets/previews/camera-look-handheld-mini-dv-camcorder-footage-f-761919.webp" alt="Product Commercial Study 761919" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-look-handheld-mini-dv-camcorder-footage-f-761919.webp" alt="Product Commercial Study 761919" width="720" /></a>
 
 ## Metadata
 

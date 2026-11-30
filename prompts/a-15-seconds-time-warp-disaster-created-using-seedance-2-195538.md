@@ -1,6 +1,6 @@
 # A 15-seconds Time-Warp Disaster Created using Seedance 2.5.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm"><img src="../assets/previews/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.webp" alt="A 15-seconds Time-Warp Disaster Created using Seedance 2.5." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.webp" alt="A 15-seconds Time-Warp Disaster Created using Seedance 2.5." width="720" /></a>
 
 ## Metadata
 

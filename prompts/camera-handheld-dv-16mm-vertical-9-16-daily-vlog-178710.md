@@ -1,6 +1,6 @@
 # Product Commercial Study 178710
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm"><img src="../assets/previews/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.webp" alt="Product Commercial Study 178710" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.webp" alt="Product Commercial Study 178710" width="720" /></a>
 
 ## Metadata
 

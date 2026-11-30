@@ -1,6 +1,6 @@
 # Cleopatra by .🪎
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm"><img src="../assets/previews/cleopatra-by-540828.webp" alt="Cleopatra by .🪎" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cleopatra-by-540828.webp" alt="Cleopatra by .🪎" width="720" /></a>
 
 ## Metadata
 

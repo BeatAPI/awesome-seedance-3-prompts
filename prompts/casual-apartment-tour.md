@@ -2,7 +2,7 @@
 
 > 休闲公寓参观
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm"><img src="../assets/previews/casual-apartment-tour.webp" alt="Casual Apartment Tour" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/casual-apartment-tour.webp" alt="Casual Apartment Tour" width="720" /></a>
 
 ## Metadata
 

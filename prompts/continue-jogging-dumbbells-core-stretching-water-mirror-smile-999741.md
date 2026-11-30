@@ -1,6 +1,6 @@
 # Continue jogging → dumbbells → core → stretching → water → mirror smile.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm"><img src="../assets/previews/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.webp" alt="Continue jogging → dumbbells → core → stretching → water → mirror smile." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.webp" alt="Continue jogging → dumbbells → core → stretching → water → mirror smile." width="720" /></a>
 
 ## Metadata
 

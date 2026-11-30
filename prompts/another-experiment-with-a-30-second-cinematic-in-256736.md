@@ -1,6 +1,6 @@
 # Animation Study 256736
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm"><img src="../assets/previews/another-experiment-with-a-30-second-cinematic-in-256736.webp" alt="Animation Study 256736" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/another-experiment-with-a-30-second-cinematic-in-256736.webp" alt="Animation Study 256736" width="720" /></a>
 
 ## Metadata
 

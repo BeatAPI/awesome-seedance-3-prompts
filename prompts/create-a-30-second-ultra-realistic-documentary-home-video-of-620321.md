@@ -1,6 +1,6 @@
 # Create a 30-second ultra-realistic documentary/home-video of the SAME young
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm"><img src="../assets/previews/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.webp" alt="Create a 30-second ultra-realistic documentary/home-video of the SAME young" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.webp" alt="Create a 30-second ultra-realistic documentary/home-video of the SAME young" width="720" /></a>
 
 ## Metadata
 

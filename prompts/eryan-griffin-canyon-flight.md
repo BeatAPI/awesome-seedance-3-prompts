@@ -2,7 +2,7 @@
 
 > Eryan 与狮鹫峡谷飞行
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm"><img src="../assets/previews/eryan-griffin-canyon-flight.webp" alt="Eryan and Griffin Canyon Flight" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/eryan-griffin-canyon-flight.webp" alt="Eryan and Griffin Canyon Flight" width="720" /></a>
 
 ## Metadata
 

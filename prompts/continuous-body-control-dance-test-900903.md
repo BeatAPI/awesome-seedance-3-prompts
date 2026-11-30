@@ -2,7 +2,7 @@
 
 > 连续身体控制舞蹈测试
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm"><img src="../assets/previews/continuous-body-control-dance-test-900903.webp" alt="Continuous Body-Control Dance Test" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/continuous-body-control-dance-test-900903.webp" alt="Continuous Body-Control Dance Test" width="720" /></a>
 
 ## Metadata
 

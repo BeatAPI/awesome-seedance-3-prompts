@@ -1,6 +1,6 @@
 # 30 seconds of pure cinematic martial arts with insane camera work.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm"><img src="../assets/previews/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.webp" alt="30 seconds of pure cinematic martial arts with insane camera work." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.webp" alt="30 seconds of pure cinematic martial arts with insane camera work." width="720" /></a>
 
 ## Metadata
 

@@ -2,7 +2,7 @@
 
 > 巴扎追逐电影镜头
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm"><img src="../assets/previews/bazaar-chase-cinematic.webp" alt="Bazaar Chase Cinematic" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bazaar-chase-cinematic.webp" alt="Bazaar Chase Cinematic" width="720" /></a>
 
 ## Metadata
 

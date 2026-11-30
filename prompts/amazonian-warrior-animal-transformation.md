@@ -2,7 +2,7 @@
 
 > 亚马逊战士动物变形
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm"><img src="../assets/previews/amazonian-warrior-animal-transformation.webp" alt="Amazonian Warrior Animal Transformation" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/amazonian-warrior-animal-transformation.webp" alt="Amazonian Warrior Animal Transformation" width="720" /></a>
 
 ## Metadata
 

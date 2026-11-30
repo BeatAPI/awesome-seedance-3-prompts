@@ -2,7 +2,7 @@
 
 > 塞莱斯蒂亚浮空魔法城
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm"><img src="../assets/previews/celestia-floating-magic-city.webp" alt="Celestia Floating Magic City" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/celestia-floating-magic-city.webp" alt="Celestia Floating Magic City" width="720" /></a>
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Product Commercial Study 007654
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm"><img src="../assets/previews/an-everyday-drive-made-special-by-the-glow-of-th-007654.webp" alt="Product Commercial Study 007654" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/an-everyday-drive-made-special-by-the-glow-of-th-007654.webp" alt="Product Commercial Study 007654" width="720" /></a>
 
 ## Metadata
 

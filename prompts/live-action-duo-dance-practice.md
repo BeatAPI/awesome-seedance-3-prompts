@@ -2,7 +2,7 @@
 
 > 真人双人高速舞蹈练习
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm"><img src="../assets/previews/live-action-duo-dance-practice.webp" alt="Live-Action Duo Dance Practice" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/live-action-duo-dance-practice.webp" alt="Live-Action Duo Dance Practice" width="720" /></a>
 
 ## Metadata
 

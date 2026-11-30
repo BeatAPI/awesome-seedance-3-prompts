@@ -2,7 +2,7 @@
 
 > 古风舞者人物传记
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm"><img src="../assets/previews/ancient-dance-character-biography-209987.webp" alt="Ancient Dance Character Biography" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ancient-dance-character-biography-209987.webp" alt="Ancient Dance Character Biography" width="720" /></a>
 
 ## Metadata
 

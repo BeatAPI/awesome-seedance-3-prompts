@@ -2,7 +2,7 @@
 
 > 卡通斗牛犬大战真人拳手
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm"><img src="../assets/previews/cartoon-bulldog-versus-live-boxer-029228.webp" alt="Cartoon Bulldog Versus Live Boxer" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/cartoon-bulldog-versus-live-boxer-029228.webp" alt="Cartoon Bulldog Versus Live Boxer" width="720" /></a>
 
 ## Metadata
 

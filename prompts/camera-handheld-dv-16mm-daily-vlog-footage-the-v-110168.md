@@ -1,6 +1,6 @@
 # CAMERA: Handheld DV 16mm daily vlog footage. The video MUST
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm"><img src="../assets/previews/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.webp" alt="CAMERA: Handheld DV 16mm daily vlog footage. The video MUST" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.webp" alt="CAMERA: Handheld DV 16mm daily vlog footage. The video MUST" width="720" /></a>
 
 ## Metadata
 

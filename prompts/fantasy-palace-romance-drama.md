@@ -2,7 +2,7 @@
 
 > 奇幻宫殿爱情剧
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm"><img src="../assets/previews/fantasy-palace-romance-drama.webp" alt="Fantasy Palace Romance Drama" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-palace-romance-drama.webp" alt="Fantasy Palace Romance Drama" width="720" /></a>
 
 ## Metadata
 

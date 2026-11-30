@@ -1,6 +1,6 @@
 # Action Film Study 398669
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm"><img src="../assets/previews/a-structured-15-second-high-intensity-action-due-398669.webp" alt="Action Film Study 398669" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-structured-15-second-high-intensity-action-due-398669.webp" alt="Action Film Study 398669" width="720" /></a>
 
 ## Metadata
 

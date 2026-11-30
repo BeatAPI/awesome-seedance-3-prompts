@@ -1,6 +1,6 @@
 # CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm"><img src="../assets/previews/created-this-video-using-gpt-image-2-seedance-2-5-410098.webp" alt="CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-this-video-using-gpt-image-2-seedance-2-5-410098.webp" alt="CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5" width="720" /></a>
 
 ## Metadata
 

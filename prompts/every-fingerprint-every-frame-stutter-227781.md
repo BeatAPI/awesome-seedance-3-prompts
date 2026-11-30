@@ -1,6 +1,6 @@
 # Every fingerprint, every frame stutter
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm"><img src="../assets/previews/every-fingerprint-every-frame-stutter-227781.webp" alt="Every fingerprint, every frame stutter" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/every-fingerprint-every-frame-stutter-227781.webp" alt="Every fingerprint, every frame stutter" width="720" /></a>
 
 ## Metadata
 

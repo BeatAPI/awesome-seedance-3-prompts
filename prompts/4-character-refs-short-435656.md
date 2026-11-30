@@ -1,6 +1,6 @@
 # 4 character refs + short
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm"><img src="../assets/previews/4-character-refs-short-435656.webp" alt="4 character refs + short" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/4-character-refs-short-435656.webp" alt="4 character refs + short" width="720" /></a>
 
 ## Metadata
 

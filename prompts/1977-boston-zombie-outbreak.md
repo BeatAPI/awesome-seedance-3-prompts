@@ -2,7 +2,7 @@
 
 > 1977 波士顿丧尸爆发
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm"><img src="../assets/previews/1977-boston-zombie-outbreak.webp" alt="1977 Boston Zombie Outbreak" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1977-boston-zombie-outbreak.webp" alt="1977 Boston Zombie Outbreak" width="720" /></a>
 
 ## Metadata
 

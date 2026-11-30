@@ -1,6 +1,6 @@
 # Fantasy Film Study 565204
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm"><img src="../assets/previews/fantasy-film-study-565204.webp" alt="Fantasy Film Study 565204" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/fantasy-film-study-565204.webp" alt="Fantasy Film Study 565204" width="720" /></a>
 
 ## Metadata
 

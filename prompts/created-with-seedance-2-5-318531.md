@@ -1,6 +1,6 @@
 # Created with Seedance 2.5
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-318531/video-c393d75ff15e9b69.webm"><img src="../assets/previews/created-with-seedance-2-5-318531.webp" alt="Created with Seedance 2.5" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-318531/video-c393d75ff15e9b69.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/created-with-seedance-2-5-318531.webp" alt="Created with Seedance 2.5" width="720" /></a>
 
 ## Metadata
 

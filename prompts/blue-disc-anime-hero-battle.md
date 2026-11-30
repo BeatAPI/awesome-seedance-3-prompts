@@ -2,7 +2,7 @@
 
 > 蓝色圆盘动漫英雄大战
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm"><img src="../assets/previews/blue-disc-anime-hero-battle.webp" alt="Blue-Disc Anime Hero Battle" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blue-disc-anime-hero-battle.webp" alt="Blue-Disc Anime Hero Battle" width="720" /></a>
 
 ## Metadata
 

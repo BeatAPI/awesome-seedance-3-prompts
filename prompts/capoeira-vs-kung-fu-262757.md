@@ -1,6 +1,6 @@
 # Capoeira vs. Kung Fu.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm"><img src="../assets/previews/capoeira-vs-kung-fu-262757.webp" alt="Capoeira vs. Kung Fu." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/capoeira-vs-kung-fu-262757.webp" alt="Capoeira vs. Kung Fu." width="720" /></a>
 
 ## Metadata
 

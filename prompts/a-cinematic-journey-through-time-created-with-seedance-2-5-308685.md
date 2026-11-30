@@ -1,6 +1,6 @@
 # A cinematic journey through time, created with Seedance 2.5.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm"><img src="../assets/previews/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.webp" alt="A cinematic journey through time, created with Seedance 2.5." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.webp" alt="A cinematic journey through time, created with Seedance 2.5." width="720" /></a>
 
 ## Metadata
 

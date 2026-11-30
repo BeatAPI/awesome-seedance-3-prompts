@@ -2,7 +2,7 @@
 
 > 巨人与巨龙湖畔大战
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm"><img src="../assets/previews/giant-and-dragon-lake-battle.webp" alt="Giant and Dragon Lake Battle" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/giant-and-dragon-lake-battle.webp" alt="Giant and Dragon Lake Battle" width="720" /></a>
 
 ## Metadata
 

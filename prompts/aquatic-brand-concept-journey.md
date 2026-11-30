@@ -2,7 +2,7 @@
 
 > 水世界品牌概念之旅
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm"><img src="../assets/previews/aquatic-brand-concept-journey.webp" alt="Aquatic Brand Concept Journey" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/aquatic-brand-concept-journey.webp" alt="Aquatic Brand Concept Journey" width="720" /></a>
 
 ## Metadata
 

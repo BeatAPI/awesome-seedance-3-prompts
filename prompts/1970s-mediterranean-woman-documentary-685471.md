@@ -2,7 +2,7 @@
 
 > 1970 年代地中海女性纪录片
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm"><img src="../assets/previews/1970s-mediterranean-woman-documentary-685471.webp" alt="1970s Mediterranean Woman Documentary" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/1970s-mediterranean-woman-documentary-685471.webp" alt="1970s Mediterranean Woman Documentary" width="720" /></a>
 
 ## Metadata
 

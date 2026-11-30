@@ -1,6 +1,6 @@
 # Action Film Study 279563
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm"><img src="../assets/previews/action-film-study-279563.webp" alt="Action Film Study 279563" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-279563.webp" alt="Action Film Study 279563" width="720" /></a>
 
 ## Metadata
 

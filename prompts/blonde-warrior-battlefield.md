@@ -2,7 +2,7 @@
 
 > 金发女战士战场
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm"><img src="../assets/previews/blonde-warrior-battlefield.webp" alt="Blonde Warrior Battlefield" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/blonde-warrior-battlefield.webp" alt="Blonde Warrior Battlefield" width="720" /></a>
 
 ## Metadata
 

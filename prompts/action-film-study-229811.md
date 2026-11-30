@@ -1,6 +1,6 @@
 # Action Film Study 229811
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm"><img src="../assets/previews/action-film-study-229811.webp" alt="Action Film Study 229811" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/action-film-study-229811.webp" alt="Action Film Study 229811" width="720" /></a>
 
 ## Metadata
 

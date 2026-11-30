@@ -1,6 +1,6 @@
 # Cinematic Travel Study 020061
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm"><img src="../assets/previews/bytedance-released-an-official-mpt-guide-and-mos-020061.webp" alt="Cinematic Travel Study 020061" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/bytedance-released-an-official-mpt-guide-and-mos-020061.webp" alt="Cinematic Travel Study 020061" width="720" /></a>
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Horror Film Study 945734
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm"><img src="../assets/previews/ai-video-generation-just-got-terrifyingly-good-945734.webp" alt="Horror Film Study 945734" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/ai-video-generation-just-got-terrifyingly-good-945734.webp" alt="Horror Film Study 945734" width="720" /></a>
 
 ## Metadata
 

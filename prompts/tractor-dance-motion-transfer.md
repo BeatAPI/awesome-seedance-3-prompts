@@ -2,7 +2,7 @@
 
 > 拖拉机舞动作迁移
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm"><img src="../assets/previews/tractor-dance-motion-transfer.webp" alt="Tractor Dance Motion Transfer" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm"><img src="https://media.beatapi.io/showcase/awesome-seedance-3-prompts/previews/tractor-dance-motion-transfer.webp" alt="Tractor Dance Motion Transfer" width="720" /></a>
 
 ## Metadata
 
