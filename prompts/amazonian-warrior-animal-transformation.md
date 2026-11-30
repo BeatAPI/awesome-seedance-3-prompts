@@ -2,7 +2,7 @@
 
 > 亚马逊战士动物变形
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/poster-d4092128e07e1187.jpg" alt="Amazonian Warrior Animal Transformation" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm"><img src="../assets/previews/amazonian-warrior-animal-transformation.webp" alt="Amazonian Warrior Animal Transformation" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** fantasy
-- **Creator:** [@raza8542121](https://x.com/raza8542121/status/2083129360672776304)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm)
+- **Creator Credit:** @raza8542121
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm)
 
 ## Prompt
 
@@ -33,4 +33,4 @@ Maintain one continuous uninterrupted shot, seamless transitions, consistent cha
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

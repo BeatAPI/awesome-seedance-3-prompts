@@ -1,6 +1,6 @@
 # "A Pixar style short. Dave checks the sky before leaving home, gets ambushed by
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/poster-b75ebfa56237a3bb.jpg" alt="&quot;A Pixar style short. Dave checks the sky before leaving home, gets ambushed by" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm"><img src="../assets/previews/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.webp" alt="&quot;A Pixar style short. Dave checks the sky before leaving home, gets ambushed by" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 20s
 - **Aspect Ratio:** 16:9
 - **Tags:** cinematic-action
-- **Creator:** [@ContentStudioio](https://x.com/ContentStudioio/status/2086845291282551127)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm)
+- **Creator Credit:** @ContentStudioio
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm)
 
 ## Prompt
 
@@ -27,4 +27,4 @@ Which would you run?
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

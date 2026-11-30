@@ -8,10 +8,10 @@
 
 Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline library — playable WebM clips, structured multi-shot prompts, and creator attribution by [BeatAPI](https://beatapi.io).
 
-**[Use Seedance 2.5 via BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts)** · **[Browse 330+ Live 2.5 Gallery](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts)** · **[Full JSON Catalog](./data/cases.json)** · **[Submit a Prompt](https://github.com/BeatAPI/awesome-seedance-3-prompts/issues/new?template=prompt.yml)**
+**60 self-hosted visual cases** · **[Use Seedance 2.5 via BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts)** · **[Browse 330+ Live 2.5 Gallery](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts)** · **[Full JSON Catalog](./data/cases.json)** · **[Submit a Prompt](https://github.com/BeatAPI/awesome-seedance-3-prompts/issues/new?template=prompt.yml)**
 
 > **Pre-Release Tracker · Seedance 2.5 Baseline Ready for Day-1 Seedance 3.0 Upgrades**
-> ByteDance has not officially published Seedance 3.0 API IDs yet (community reports point to late December 2026, coinciding with Volcano Engine Winter FORCE Conference on Dec 16–18, 2026). All 36 playable examples below are **verified Seedance 2.5 baselines** curated for immediate Day-1 `v2.5 vs v3.0` side-by-side testing. Star this repo to follow Day-1 3.0 prompts.
+> ByteDance has not officially published Seedance 3.0 API IDs yet (community reports point to late December 2026, coinciding with Volcano Engine Winter FORCE Conference on Dec 16–18, 2026). All 60 playable examples below are **verified BeatAPI-hosted Seedance 2.5 baselines** curated for immediate Day-1 `v2.5 vs v3.0` side-by-side testing.
 
 ## Seedance 3.0 Release & Spec Watchlist
 
@@ -23,10 +23,11 @@ Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline libr
 
 ## Contents
 
-- [Stories & Films](#stories-films) (17)
-- [Action, Anime & Fantasy](#action-anime-fantasy) (9)
+- [Stories & Films](#stories-films) (32)
+- [Action, Anime & Fantasy](#action-anime-fantasy) (15)
 - [Music & Performance](#music-performance) (4)
-- [Vlog, UGC & Social](#vlog-ugc-social) (6)
+- [Vlog, UGC & Social](#vlog-ugc-social) (9)
+- [Browse full prompt table](./prompts/README.md) (60)
 - [How to use these prompts](#how-to-use-these-prompts)
 - [More BeatAPI Prompt & Coding Galleries](#more-beatapi-prompt-coding-galleries)
 - [Credits & License](#credits-license)
@@ -36,82 +37,152 @@ Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline libr
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/poster-fbf5658f7edc5e8b.jpg" alt="1970s Mediterranean Woman Documentary" width="100%"></a><br><a href="./prompts/1970s-mediterranean-woman-documentary-685471.md"><strong>1970s Mediterranean Woman Documentary</strong></a><br>
-<a href="https://x.com/hey_am_cherry/status/2083561941004685471">@hey_am_cherry</a> · <a href="./prompts/1970s-mediterranean-woman-documentary-685471.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 9:16 · documentary</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm"><img src="./assets/previews/1970s-mediterranean-woman-documentary-685471.webp" alt="1970s Mediterranean Woman Documentary" width="100%"></a><br><a href="./prompts/1970s-mediterranean-woman-documentary-685471.md"><strong>1970s Mediterranean Woman Documentary</strong></a><br>
+@hey_am_cherry · <a href="./prompts/1970s-mediterranean-woman-documentary-685471.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 9:16 · documentary</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/poster-f0d31fc5ec796d47.jpg" alt="1977 Boston Zombie Outbreak" width="100%"></a><br><a href="./prompts/1977-boston-zombie-outbreak.md"><strong>1977 Boston Zombie Outbreak</strong></a><br>
-<a href="https://x.com/Bou_bee/status/2083092357248106686">@Bou_bee</a> · <a href="./prompts/1977-boston-zombie-outbreak.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-story</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm"><img src="./assets/previews/1977-boston-zombie-outbreak.webp" alt="1977 Boston Zombie Outbreak" width="100%"></a><br><a href="./prompts/1977-boston-zombie-outbreak.md"><strong>1977 Boston Zombie Outbreak</strong></a><br>
+@Bou_bee · <a href="./prompts/1977-boston-zombie-outbreak.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-story</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/poster-851b5825a7348b47.jpg" alt="Product Commercial Study 683460" width="100%"></a><br><a href="./prompts/30-second-ultra-realistic-multi-shot-candid-obse-683460.md"><strong>Product Commercial Study 683460</strong></a><br>
-<a href="https://x.com/Naiknelofar788/status/2086463744314683460">@Naiknelofar788</a> · <a href="./prompts/30-second-ultra-realistic-multi-shot-candid-obse-683460.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · brand-film</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/poster-db12e244e7becd01.jpg" alt="30 seconds of pure cinematic martial arts with insane camera work." width="100%"></a><br><a href="./prompts/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.md"><strong>30 seconds of pure cinematic martial arts with insane camera work.</strong></a><br>
-<a href="https://x.com/CharaspowerAI/status/2086830115527250284">@CharaspowerAI</a> · <a href="./prompts/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · music-video</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/35-kling-974383/video-9cebefd0823c4131.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/35-kling-974383/poster-8281f82a92d20109.jpg" alt="這個短片本來是想用3段5秒的 Kling 來做" width="100%"></a><br><a href="./prompts/35-kling-974383.md"><strong>這個短片本來是想用3段5秒的 Kling 來做</strong></a><br>
-<a href="https://x.com/Langby2/status/2086385886451974383">@Langby2</a> · <a href="./prompts/35-kling-974383.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/35-kling-974383/video-9cebefd0823c4131.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · cinematic-action</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/poster-d0ece72b350862bc.jpg" alt="4 character refs + short" width="100%"></a><br><a href="./prompts/4-character-refs-short-435656.md"><strong>4 character refs + short</strong></a><br>
-<a href="https://x.com/Dee_Ann_Rose/status/2085927721335435656">@Dee_Ann_Rose</a> · <a href="./prompts/4-character-refs-short-435656.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-story</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm"><img src="./assets/previews/30-second-ultra-realistic-multi-shot-candid-obse-683460.webp" alt="Product Commercial Study 683460" width="100%"></a><br><a href="./prompts/30-second-ultra-realistic-multi-shot-candid-obse-683460.md"><strong>Product Commercial Study 683460</strong></a><br>
+@Naiknelofar788 · <a href="./prompts/30-second-ultra-realistic-multi-shot-candid-obse-683460.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · brand-film</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/poster-82cbb7ccdbe497bb.jpg" alt="5 minutes a day. Just for you." width="100%"></a><br><a href="./prompts/5-minutes-a-day-just-for-you-019376.md"><strong>5 minutes a day. Just for you.</strong></a><br>
-<a href="https://x.com/HeyZoyaKhan/status/2086797158125019376">@HeyZoyaKhan</a> · <a href="./prompts/5-minutes-a-day-just-for-you-019376.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm">Video</a><br><sub>Seedance 2.5 Baseline · 33s · 16:9 · brand-film</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm"><img src="./assets/previews/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.webp" alt="30 seconds of pure cinematic martial arts with insane camera work." width="100%"></a><br><a href="./prompts/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.md"><strong>30 seconds of pure cinematic martial arts with insane camera work.</strong></a><br>
+@CharaspowerAI · <a href="./prompts/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · music-video</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/57-60-962471/video-c1b889455b4bdb3e.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/57-60-962471/poster-1f7545dd22dd6a7c.jpg" alt="57-60秒：中宗察覺兩人異樣，忍不住大笑出聲，畫面在溫馨笑聲中緩慢淡出。" width="100%"></a><br><a href="./prompts/57-60-962471.md"><strong>57-60秒：中宗察覺兩人異樣，忍不住大笑出聲，畫面在溫馨笑聲中緩慢淡出。</strong></a><br>
-<a href="https://x.com/drjoetw/status/2085949088818962471">@drjoetw</a> · <a href="./prompts/57-60-962471.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/57-60-962471/video-c1b889455b4bdb3e.webm">Video</a><br><sub>Seedance 2.5 Baseline · 59s · 16:9 · cinematic-story</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/35-kling-974383/video-9cebefd0823c4131.webm"><img src="./assets/previews/35-kling-974383.webp" alt="這個短片本來是想用3段5秒的 Kling 來做" width="100%"></a><br><a href="./prompts/35-kling-974383.md"><strong>這個短片本來是想用3段5秒的 Kling 來做</strong></a><br>
+@Langby2 · <a href="./prompts/35-kling-974383.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/35-kling-974383/video-9cebefd0823c4131.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · cinematic-action</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/poster-31e8e10f9afbf68d.jpg" alt="A 15-seconds Time-Warp Disaster Created using Seedance 2.5." width="100%"></a><br><a href="./prompts/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.md"><strong>A 15-seconds Time-Warp Disaster Created using Seedance 2.5.</strong></a><br>
-<a href="https://x.com/IsabellaHan_/status/2086853253791195538">@IsabellaHan_</a> · <a href="./prompts/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · music-video</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/poster-c9f1a5faa82c731f.jpg" alt="A 30-second 3D animated action + emotional story built around" width="100%"></a><br><a href="./prompts/a-30-second-3d-animated-action-emotional-story-b-685821.md"><strong>A 30-second 3D animated action + emotional story built around</strong></a><br>
-<a href="https://x.com/ManuAGI01/status/2085932403596685821">@ManuAGI01</a> · <a href="./prompts/a-30-second-3d-animated-action-emotional-story-b-685821.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-action</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/poster-bd50d37ef58d0f76.jpg" alt="A cinematic journey through time, created with Seedance 2.5." width="100%"></a><br><a href="./prompts/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.md"><strong>A cinematic journey through time, created with Seedance 2.5.</strong></a><br>
-<a href="https://x.com/RuzainaMeer/status/2096837494000308685">@RuzainaMeer</a> · <a href="./prompts/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · music-video</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/poster-b75ebfa56237a3bb.jpg" alt="&quot;A Pixar style short. Dave checks the sky before leaving home, gets ambushed by" width="100%"></a><br><a href="./prompts/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.md"><strong>&quot;A Pixar style short. Dave checks the sky before leaving home, gets ambushed by</strong></a><br>
-<a href="https://x.com/ContentStudioio/status/2086845291282551127">@ContentStudioio</a> · <a href="./prompts/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm">Video</a><br><sub>Seedance 2.5 Baseline · 20s · 16:9 · cinematic-action</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm"><img src="./assets/previews/4-character-refs-short-435656.webp" alt="4 character refs + short" width="100%"></a><br><a href="./prompts/4-character-refs-short-435656.md"><strong>4 character refs + short</strong></a><br>
+@Dee_Ann_Rose · <a href="./prompts/4-character-refs-short-435656.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/4-character-refs-short-435656/video-fc04b50d41bb22cd.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-story</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/poster-4865ca414cd619f3.jpg" alt="Action Film Study 398669" width="100%"></a><br><a href="./prompts/a-structured-15-second-high-intensity-action-due-398669.md"><strong>Action Film Study 398669</strong></a><br>
-<a href="https://x.com/Langby2/status/2086494563347398669">@Langby2</a> · <a href="./prompts/a-structured-15-second-high-intensity-action-due-398669.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · cinematic-action</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm"><img src="./assets/previews/5-minutes-a-day-just-for-you-019376.webp" alt="5 minutes a day. Just for you." width="100%"></a><br><a href="./prompts/5-minutes-a-day-just-for-you-019376.md"><strong>5 minutes a day. Just for you.</strong></a><br>
+@HeyZoyaKhan · <a href="./prompts/5-minutes-a-day-just-for-you-019376.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm">Video</a><br><sub>Seedance 2.5 Baseline · 33s · 16:9 · brand-film</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/poster-5669123cb6ec5242.jpg" alt="Action Film Study 229811" width="100%"></a><br><a href="./prompts/action-film-study-229811.md"><strong>Action Film Study 229811</strong></a><br>
-<a href="https://x.com/Strength04_X/status/2084820946595229811">@Strength04_X</a> · <a href="./prompts/action-film-study-229811.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-action</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/57-60-962471/video-c1b889455b4bdb3e.webm"><img src="./assets/previews/57-60-962471.webp" alt="57-60秒：中宗察覺兩人異樣，忍不住大笑出聲，畫面在溫馨笑聲中緩慢淡出。" width="100%"></a><br><a href="./prompts/57-60-962471.md"><strong>57-60秒：中宗察覺兩人異樣，忍不住大笑出聲，畫面在溫馨笑聲中緩慢淡出。</strong></a><br>
+@drjoetw · <a href="./prompts/57-60-962471.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/57-60-962471/video-c1b889455b4bdb3e.webm">Video</a><br><sub>Seedance 2.5 Baseline · 59s · 16:9 · cinematic-story</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/poster-350c70ab73dc15f6.jpg" alt="Action Film Study 279563" width="100%"></a><br><a href="./prompts/action-film-study-279563.md"><strong>Action Film Study 279563</strong></a><br>
-<a href="https://x.com/doctorwasif/status/2085224480155279563">@doctorwasif</a> · <a href="./prompts/action-film-study-279563.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · cinematic-action</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm"><img src="./assets/previews/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.webp" alt="A 15-seconds Time-Warp Disaster Created using Seedance 2.5." width="100%"></a><br><a href="./prompts/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.md"><strong>A 15-seconds Time-Warp Disaster Created using Seedance 2.5.</strong></a><br>
+@IsabellaHan_ · <a href="./prompts/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · music-video</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/poster-adf0c60a33803083.jpg" alt="Action Film Study 720086" width="100%"></a><br><a href="./prompts/action-film-study-720086.md"><strong>Action Film Study 720086</strong></a><br>
-<a href="https://x.com/Strength04_X/status/2086040562583720086">@Strength04_X</a> · <a href="./prompts/action-film-study-720086.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-action</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm"><img src="./assets/previews/a-30-second-3d-animated-action-emotional-story-b-685821.webp" alt="A 30-second 3D animated action + emotional story built around" width="100%"></a><br><a href="./prompts/a-30-second-3d-animated-action-emotional-story-b-685821.md"><strong>A 30-second 3D animated action + emotional story built around</strong></a><br>
+@ManuAGI01 · <a href="./prompts/a-30-second-3d-animated-action-emotional-story-b-685821.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-30-second-3d-animated-action-emotional-story-b-685821/video-fafc0fb10175d81d.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-action</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/poster-7032c5a8cc002b99.jpg" alt="Horror Film Study 945734" width="100%"></a><br><a href="./prompts/ai-video-generation-just-got-terrifyingly-good-945734.md"><strong>Horror Film Study 945734</strong></a><br>
-<a href="https://x.com/AIwithSarah_/status/2086301678735945734">@AIwithSarah_</a> · <a href="./prompts/ai-video-generation-just-got-terrifyingly-good-945734.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · horror</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm"><img src="./assets/previews/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.webp" alt="A cinematic journey through time, created with Seedance 2.5." width="100%"></a><br><a href="./prompts/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.md"><strong>A cinematic journey through time, created with Seedance 2.5.</strong></a><br>
+@RuzainaMeer · <a href="./prompts/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · music-video</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm"><img src="./assets/previews/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.webp" alt="&quot;A Pixar style short. Dave checks the sky before leaving home, gets ambushed by" width="100%"></a><br><a href="./prompts/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.md"><strong>&quot;A Pixar style short. Dave checks the sky before leaving home, gets ambushed by</strong></a><br>
+@ContentStudioio · <a href="./prompts/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-pixar-style-short-dave-checks-the-sky-before-leaving-551127/video-c42964de7b1f0dbb.webm">Video</a><br><sub>Seedance 2.5 Baseline · 20s · 16:9 · cinematic-action</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm"><img src="./assets/previews/a-structured-15-second-high-intensity-action-due-398669.webp" alt="Action Film Study 398669" width="100%"></a><br><a href="./prompts/a-structured-15-second-high-intensity-action-due-398669.md"><strong>Action Film Study 398669</strong></a><br>
+@Langby2 · <a href="./prompts/a-structured-15-second-high-intensity-action-due-398669.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · cinematic-action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm"><img src="./assets/previews/action-film-study-229811.webp" alt="Action Film Study 229811" width="100%"></a><br><a href="./prompts/action-film-study-229811.md"><strong>Action Film Study 229811</strong></a><br>
+@Strength04_X · <a href="./prompts/action-film-study-229811.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm"><img src="./assets/previews/action-film-study-279563.webp" alt="Action Film Study 279563" width="100%"></a><br><a href="./prompts/action-film-study-279563.md"><strong>Action Film Study 279563</strong></a><br>
+@doctorwasif · <a href="./prompts/action-film-study-279563.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · cinematic-action</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm"><img src="./assets/previews/action-film-study-720086.webp" alt="Action Film Study 720086" width="100%"></a><br><a href="./prompts/action-film-study-720086.md"><strong>Action Film Study 720086</strong></a><br>
+@Strength04_X · <a href="./prompts/action-film-study-720086.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm"><img src="./assets/previews/ai-video-generation-just-got-terrifyingly-good-945734.webp" alt="Horror Film Study 945734" width="100%"></a><br><a href="./prompts/ai-video-generation-just-got-terrifyingly-good-945734.md"><strong>Horror Film Study 945734</strong></a><br>
+@AIwithSarah_ · <a href="./prompts/ai-video-generation-just-got-terrifyingly-good-945734.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · horror</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm"><img src="./assets/previews/alpine-roller-coaster-ride.webp" alt="Alpine Roller-Coaster Ride" width="100%"></a><br><a href="./prompts/alpine-roller-coaster-ride.md"><strong>Alpine Roller-Coaster Ride</strong></a><br>
+@PromptSin · <a href="./prompts/alpine-roller-coaster-ride.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/alpine-roller-coaster-ride/video-f3f0e16bdf419f53.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 427:240 · cinematic-action</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm"><img src="./assets/previews/an-everyday-drive-made-special-by-the-glow-of-th-007654.webp" alt="Product Commercial Study 007654" width="100%"></a><br><a href="./prompts/an-everyday-drive-made-special-by-the-glow-of-th-007654.md"><strong>Product Commercial Study 007654</strong></a><br>
+@Just_sharon7 · <a href="./prompts/an-everyday-drive-made-special-by-the-glow-of-th-007654.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/an-everyday-drive-made-special-by-the-glow-of-th-007654/video-263ec7fa8a57fde0.webm">Video</a><br><sub>Seedance 2.5 Baseline · 21s · 16:9 · brand-film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/app-097861/video-7aeb06b3bbeeeabe.webm"><img src="./assets/previews/app-097861.webp" alt="使用首帧+提示词制作的视频用来做互动性App挺不错的。" width="100%"></a><br><a href="./prompts/app-097861.md"><strong>使用首帧+提示词制作的视频用来做互动性App挺不错的。</strong></a><br>
+@liyue_ai · <a href="./prompts/app-097861.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/app-097861/video-7aeb06b3bbeeeabe.webm">Video</a><br><sub>Seedance 2.5 Baseline · 8s · 9:16 · cinematic-story</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm"><img src="./assets/previews/aquatic-brand-concept-journey.webp" alt="Aquatic Brand Concept Journey" width="100%"></a><br><a href="./prompts/aquatic-brand-concept-journey.md"><strong>Aquatic Brand Concept Journey</strong></a><br>
+@johnAGI168 · <a href="./prompts/aquatic-brand-concept-journey.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/aquatic-brand-concept-journey/video-2be6b0e0afb0a2e4.webm">Video</a><br><sub>Seedance 2.5 Baseline · 29s · 16:9 · brand-film</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm"><img src="./assets/previews/bazaar-chase-cinematic.webp" alt="Bazaar Chase Cinematic" width="100%"></a><br><a href="./prompts/bazaar-chase-cinematic.md"><strong>Bazaar Chase Cinematic</strong></a><br>
+@ahmetmertugrul · <a href="./prompts/bazaar-chase-cinematic.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bazaar-chase-cinematic/video-4c4c03bfa22830cc.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm"><img src="./assets/previews/blonde-warrior-battlefield.webp" alt="Blonde Warrior Battlefield" width="100%"></a><br><a href="./prompts/blonde-warrior-battlefield.md"><strong>Blonde Warrior Battlefield</strong></a><br>
+@CharaspowerAI · <a href="./prompts/blonde-warrior-battlefield.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blonde-warrior-battlefield/video-abc578ca30be6efb.webm">Video</a><br><sub>Seedance 2.5 Baseline · 20s · 8:9 · cinematic-action</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm"><img src="./assets/previews/blue-disc-anime-hero-battle.webp" alt="Blue-Disc Anime Hero Battle" width="100%"></a><br><a href="./prompts/blue-disc-anime-hero-battle.md"><strong>Blue-Disc Anime Hero Battle</strong></a><br>
+@voxelplot · <a href="./prompts/blue-disc-anime-hero-battle.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/blue-disc-anime-hero-battle/video-94caf33689333954.webm">Video</a><br><sub>Seedance 2.5 Baseline · 24s · 1:1 · cinematic-action</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm"><img src="./assets/previews/bytedance-released-an-official-mpt-guide-and-mos-020061.webp" alt="Cinematic Travel Study 020061" width="100%"></a><br><a href="./prompts/bytedance-released-an-official-mpt-guide-and-mos-020061.md"><strong>Cinematic Travel Study 020061</strong></a><br>
+@twoclipping · <a href="./prompts/bytedance-released-an-official-mpt-guide-and-mos-020061.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/bytedance-released-an-official-mpt-guide-and-mos-020061/video-8af66bbcadcaf927.webm">Video</a><br><sub>Seedance 2.5 Baseline · 25s · 43:30 · cinematic-story</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm"><img src="./assets/previews/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.webp" alt="CAMERA: Handheld DV 16mm daily vlog footage. The video MUST" width="100%"></a><br><a href="./prompts/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.md"><strong>CAMERA: Handheld DV 16mm daily vlog footage. The video MUST</strong></a><br>
+@maxxmalist · <a href="./prompts/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-daily-vlog-footage-the-v-110168/video-a037aa546c356666.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · music-video</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm"><img src="./assets/previews/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.webp" alt="Product Commercial Study 178710" width="100%"></a><br><a href="./prompts/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.md"><strong>Product Commercial Study 178710</strong></a><br>
+@maxxmalist · <a href="./prompts/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-handheld-dv-16mm-vertical-9-16-daily-vlog-178710/video-534bb32fcbefccb8.webm">Video</a><br><sub>Seedance 2.5 Baseline · 16s · 9:16 · brand-film</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm"><img src="./assets/previews/camera-look-handheld-mini-dv-camcorder-footage-f-761919.webp" alt="Product Commercial Study 761919" width="100%"></a><br><a href="./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-761919.md"><strong>Product Commercial Study 761919</strong></a><br>
+@Strength04_X · <a href="./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-761919.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-761919/video-fdc553f782dd671c.webm">Video</a><br><sub>Seedance 2.5 Baseline · 31s · 16:9 · brand-film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-981913/video-acad16faf28aa298.webm"><img src="./assets/previews/camera-look-handheld-mini-dv-camcorder-footage-f-981913.webp" alt="Product Commercial Study 981913" width="100%"></a><br><a href="./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-981913.md"><strong>Product Commercial Study 981913</strong></a><br>
+@Strength04_X · <a href="./prompts/camera-look-handheld-mini-dv-camcorder-footage-f-981913.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/camera-look-handheld-mini-dv-camcorder-footage-f-981913/video-acad16faf28aa298.webm">Video</a><br><sub>Seedance 2.5 Baseline · 31s · 16:9 · brand-film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm"><img src="./assets/previews/capoeira-vs-kung-fu-262757.webp" alt="Capoeira vs. Kung Fu." width="100%"></a><br><a href="./prompts/capoeira-vs-kung-fu-262757.md"><strong>Capoeira vs. Kung Fu.</strong></a><br>
+@pyona_ai · <a href="./prompts/capoeira-vs-kung-fu-262757.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/capoeira-vs-kung-fu-262757/video-be57f0f9245f362d.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · cinematic-story</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm"><img src="./assets/previews/cartoon-bulldog-versus-live-boxer-029228.webp" alt="Cartoon Bulldog Versus Live Boxer" width="100%"></a><br><a href="./prompts/cartoon-bulldog-versus-live-boxer-029228.md"><strong>Cartoon Bulldog Versus Live Boxer</strong></a><br>
+@BaBELL81 · <a href="./prompts/cartoon-bulldog-versus-live-boxer-029228.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cartoon-bulldog-versus-live-boxer-029228/video-ca3142256c322af3.webm">Video</a><br><sub>Seedance 2.5 Baseline · 24s · 16:9 · brand-film</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm"><img src="./assets/previews/catch-it-clean-it-grill-it-eat-it-all-100-657649.webp" alt="catch it, clean it, grill it, eat it, all 100% AI with Seedance 2.5" width="100%"></a><br><a href="./prompts/catch-it-clean-it-grill-it-eat-it-all-100-657649.md"><strong>catch it, clean it, grill it, eat it, all 100% AI with Seedance 2.5</strong></a><br>
+@abxxai · <a href="./prompts/catch-it-clean-it-grill-it-eat-it-all-100-657649.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/catch-it-clean-it-grill-it-eat-it-all-100-657649/video-d1a5faa43e375327.webm">Video</a><br><sub>Seedance 2.5 Baseline · 28s · 16:9 · music-video</sub>
 </td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -122,44 +193,72 @@ Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline libr
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/poster-cc7ad45ad226af33.jpg" alt="19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre." width="100%"></a><br><a href="./prompts/19-0-20-6-crash-zoom-into-her-eyes-one-305933.md"><strong>19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre.</strong></a><br>
-<a href="https://x.com/Dheepanratnam/status/2087052653549305933">@Dheepanratnam</a> · <a href="./prompts/19-0-20-6-crash-zoom-into-her-eyes-one-305933.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · animation</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm"><img src="./assets/previews/19-0-20-6-crash-zoom-into-her-eyes-one-305933.webp" alt="19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre." width="100%"></a><br><a href="./prompts/19-0-20-6-crash-zoom-into-her-eyes-one-305933.md"><strong>19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre.</strong></a><br>
+@Dheepanratnam · <a href="./prompts/19-0-20-6-crash-zoom-into-her-eyes-one-305933.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · animation</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/poster-2120348cf75c76e6.jpg" alt="Anime Film Study 040994" width="100%"></a><br><a href="./prompts/30-second-photorealistic-live-action-comedy-16-9-040994.md"><strong>Anime Film Study 040994</strong></a><br>
-<a href="https://x.com/Naiknelofar788/status/2086137358358040994">@Naiknelofar788</a> · <a href="./prompts/30-second-photorealistic-live-action-comedy-16-9-040994.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · animation</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm"><img src="./assets/previews/30-second-photorealistic-live-action-comedy-16-9-040994.webp" alt="Anime Film Study 040994" width="100%"></a><br><a href="./prompts/30-second-photorealistic-live-action-comedy-16-9-040994.md"><strong>Anime Film Study 040994</strong></a><br>
+@Naiknelofar788 · <a href="./prompts/30-second-photorealistic-live-action-comedy-16-9-040994.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · animation</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/poster-d4092128e07e1187.jpg" alt="Amazonian Warrior Animal Transformation" width="100%"></a><br><a href="./prompts/amazonian-warrior-animal-transformation.md"><strong>Amazonian Warrior Animal Transformation</strong></a><br>
-<a href="https://x.com/raza8542121/status/2083129360672776304">@raza8542121</a> · <a href="./prompts/amazonian-warrior-animal-transformation.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · fantasy</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/poster-6bcd7b50fdad9b5c.jpg" alt="Animation Study 256736" width="100%"></a><br><a href="./prompts/another-experiment-with-a-30-second-cinematic-in-256736.md"><strong>Animation Study 256736</strong></a><br>
-<a href="https://x.com/Prompting_Pixel/status/2085755137126256736">@Prompting_Pixel</a> · <a href="./prompts/another-experiment-with-a-30-second-cinematic-in-256736.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · animation</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/poster-a58bb10119d6eee8.jpg" alt="Celestia Floating Magic City" width="100%"></a><br><a href="./prompts/celestia-floating-magic-city.md"><strong>Celestia Floating Magic City</strong></a><br>
-<a href="https://x.com/kantakanta1233/status/2083291892163506584">@kantakanta1233</a> · <a href="./prompts/celestia-floating-magic-city.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 4:3 · fantasy</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/poster-3c2a5097f6d53590.jpg" alt="Children and Dragons Picnic Chaos" width="100%"></a><br><a href="./prompts/children-and-dragons-picnic-chaos-175096.md"><strong>Children and Dragons Picnic Chaos</strong></a><br>
-<a href="https://x.com/AiMeowing/status/2083516822054175096">@AiMeowing</a> · <a href="./prompts/children-and-dragons-picnic-chaos-175096.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · animation</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm"><img src="./assets/previews/amazonian-warrior-animal-transformation.webp" alt="Amazonian Warrior Animal Transformation" width="100%"></a><br><a href="./prompts/amazonian-warrior-animal-transformation.md"><strong>Amazonian Warrior Animal Transformation</strong></a><br>
+@raza8542121 · <a href="./prompts/amazonian-warrior-animal-transformation.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/amazonian-warrior-animal-transformation/video-457affc3886e4839.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · fantasy</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/poster-a7dca5e4a66a1972.jpg" alt="Cleopatra by .🪎" width="100%"></a><br><a href="./prompts/cleopatra-by-540828.md"><strong>Cleopatra by .🪎</strong></a><br>
-<a href="https://x.com/VeraVCreates/status/2083758894770540828">@VeraVCreates</a> · <a href="./prompts/cleopatra-by-540828.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · fantasy</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm"><img src="./assets/previews/another-experiment-with-a-30-second-cinematic-in-256736.webp" alt="Animation Study 256736" width="100%"></a><br><a href="./prompts/another-experiment-with-a-30-second-cinematic-in-256736.md"><strong>Animation Study 256736</strong></a><br>
+@Prompting_Pixel · <a href="./prompts/another-experiment-with-a-30-second-cinematic-in-256736.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/another-experiment-with-a-30-second-cinematic-in-256736/video-7a23a7826e25c5be.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · animation</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/poster-edfaca55b2e73133.jpg" alt="Created with Seedance 2.5" width="100%"></a><br><a href="./prompts/created-with-seedance-2-5-141060.md"><strong>Created with Seedance 2.5</strong></a><br>
-<a href="https://x.com/Dheepanratnam/status/2087207404463141060">@Dheepanratnam</a> · <a href="./prompts/created-with-seedance-2-5-141060.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm">Video</a><br><sub>Seedance 2.5 Baseline · 31s · 16:9 · animation</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm"><img src="./assets/previews/celestia-floating-magic-city.webp" alt="Celestia Floating Magic City" width="100%"></a><br><a href="./prompts/celestia-floating-magic-city.md"><strong>Celestia Floating Magic City</strong></a><br>
+@kantakanta1233 · <a href="./prompts/celestia-floating-magic-city.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 4:3 · fantasy</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/poster-a9607a2eb380559e.jpg" alt="Created with Seedance 2.5 on" width="100%"></a><br><a href="./prompts/created-with-seedance-2-5-on-822971.md"><strong>Created with Seedance 2.5 on</strong></a><br>
-<a href="https://x.com/MrDasOnX/status/2087099309057822971">@MrDasOnX</a> · <a href="./prompts/created-with-seedance-2-5-on-822971.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · animation</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm"><img src="./assets/previews/children-and-dragons-picnic-chaos-175096.webp" alt="Children and Dragons Picnic Chaos" width="100%"></a><br><a href="./prompts/children-and-dragons-picnic-chaos-175096.md"><strong>Children and Dragons Picnic Chaos</strong></a><br>
+@AiMeowing · <a href="./prompts/children-and-dragons-picnic-chaos-175096.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · animation</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm"><img src="./assets/previews/cleopatra-by-540828.webp" alt="Cleopatra by .🪎" width="100%"></a><br><a href="./prompts/cleopatra-by-540828.md"><strong>Cleopatra by .🪎</strong></a><br>
+@VeraVCreates · <a href="./prompts/cleopatra-by-540828.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm"><img src="./assets/previews/created-with-seedance-2-5-141060.webp" alt="Created with Seedance 2.5" width="100%"></a><br><a href="./prompts/created-with-seedance-2-5-141060.md"><strong>Created with Seedance 2.5</strong></a><br>
+@Dheepanratnam · <a href="./prompts/created-with-seedance-2-5-141060.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm">Video</a><br><sub>Seedance 2.5 Baseline · 31s · 16:9 · animation</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm"><img src="./assets/previews/created-with-seedance-2-5-on-822971.webp" alt="Created with Seedance 2.5 on" width="100%"></a><br><a href="./prompts/created-with-seedance-2-5-on-822971.md"><strong>Created with Seedance 2.5 on</strong></a><br>
+@MrDasOnX · <a href="./prompts/created-with-seedance-2-5-on-822971.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · animation</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm"><img src="./assets/previews/dark-fantasy-anime-flythrough-opening-591666.webp" alt="Dark-Fantasy Anime Flythrough Opening" width="100%"></a><br><a href="./prompts/dark-fantasy-anime-flythrough-opening-591666.md"><strong>Dark-Fantasy Anime Flythrough Opening</strong></a><br>
+@yachimat_manga · <a href="./prompts/dark-fantasy-anime-flythrough-opening-591666.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/dark-fantasy-anime-flythrough-opening-591666/video-5bb0becf20c97614.webm">Video</a><br><sub>Seedance 2.5 Baseline · 24s · 16:9 · animation</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm"><img src="./assets/previews/eryan-griffin-canyon-flight.webp" alt="Eryan and Griffin Canyon Flight" width="100%"></a><br><a href="./prompts/eryan-griffin-canyon-flight.md"><strong>Eryan and Griffin Canyon Flight</strong></a><br>
+@markusmak12 · <a href="./prompts/eryan-griffin-canyon-flight.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/eryan-griffin-canyon-flight/video-8e8a324f2fd2f6c4.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm"><img src="./assets/previews/every-fingerprint-every-frame-stutter-227781.webp" alt="Every fingerprint, every frame stutter" width="100%"></a><br><a href="./prompts/every-fingerprint-every-frame-stutter-227781.md"><strong>Every fingerprint, every frame stutter</strong></a><br>
+@magnific · <a href="./prompts/every-fingerprint-every-frame-stutter-227781.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/every-fingerprint-every-frame-stutter-227781/video-069063c71273733d.webm">Video</a><br><sub>Seedance 2.5 Baseline · 19s · 4:5 · animation</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm"><img src="./assets/previews/fantasy-film-study-565204.webp" alt="Fantasy Film Study 565204" width="100%"></a><br><a href="./prompts/fantasy-film-study-565204.md"><strong>Fantasy Film Study 565204</strong></a><br>
+@Dheepanratnam · <a href="./prompts/fantasy-film-study-565204.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-film-study-565204/video-999f8eace5c51712.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm"><img src="./assets/previews/fantasy-palace-romance-drama.webp" alt="Fantasy Palace Romance Drama" width="100%"></a><br><a href="./prompts/fantasy-palace-romance-drama.md"><strong>Fantasy Palace Romance Drama</strong></a><br>
+@Just_sharon7 · <a href="./prompts/fantasy-palace-romance-drama.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/video-b088c21af7168025.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · fantasy</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm"><img src="./assets/previews/giant-and-dragon-lake-battle.webp" alt="Giant and Dragon Lake Battle" width="100%"></a><br><a href="./prompts/giant-and-dragon-lake-battle.md"><strong>Giant and Dragon Lake Battle</strong></a><br>
+@hedo_ist · <a href="./prompts/giant-and-dragon-lake-battle.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/giant-and-dragon-lake-battle/video-b1a38b4d11848024.webm">Video</a><br><sub>Seedance 2.5 Baseline · 40s · 7:6 · fantasy</sub>
 </td>
 </tr>
 </table>
@@ -169,22 +268,22 @@ Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline libr
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/poster-708d0c55440def06.jpg" alt="Ancient Dance Character Biography" width="100%"></a><br><a href="./prompts/ancient-dance-character-biography-209987.md"><strong>Ancient Dance Character Biography</strong></a><br>
-<a href="https://x.com/MrLarus/status/2083558691895209987">@MrLarus</a> · <a href="./prompts/ancient-dance-character-biography-209987.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · performance</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm"><img src="./assets/previews/ancient-dance-character-biography-209987.webp" alt="Ancient Dance Character Biography" width="100%"></a><br><a href="./prompts/ancient-dance-character-biography-209987.md"><strong>Ancient Dance Character Biography</strong></a><br>
+@MrLarus · <a href="./prompts/ancient-dance-character-biography-209987.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · performance</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/poster-337e62e08b39fe2a.jpg" alt="Continuous Body-Control Dance Test" width="100%"></a><br><a href="./prompts/continuous-body-control-dance-test-900903.md"><strong>Continuous Body-Control Dance Test</strong></a><br>
-<a href="https://x.com/noman23761/status/2083478189028900903">@noman23761</a> · <a href="./prompts/continuous-body-control-dance-test-900903.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · dance</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm"><img src="./assets/previews/continuous-body-control-dance-test-900903.webp" alt="Continuous Body-Control Dance Test" width="100%"></a><br><a href="./prompts/continuous-body-control-dance-test-900903.md"><strong>Continuous Body-Control Dance Test</strong></a><br>
+@noman23761 · <a href="./prompts/continuous-body-control-dance-test-900903.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · dance</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/poster-a10f540f0c9ee14b.jpg" alt="Live-Action Duo Dance Practice" width="100%"></a><br><a href="./prompts/live-action-duo-dance-practice.md"><strong>Live-Action Duo Dance Practice</strong></a><br>
-<a href="https://x.com/sailorv321/status/2083090842814996920">@sailorv321</a> · <a href="./prompts/live-action-duo-dance-practice.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · dance</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm"><img src="./assets/previews/live-action-duo-dance-practice.webp" alt="Live-Action Duo Dance Practice" width="100%"></a><br><a href="./prompts/live-action-duo-dance-practice.md"><strong>Live-Action Duo Dance Practice</strong></a><br>
+@sailorv321 · <a href="./prompts/live-action-duo-dance-practice.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · dance</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/poster-8e5ea10fc88f1b3c.jpg" alt="Tractor Dance Motion Transfer" width="100%"></a><br><a href="./prompts/tractor-dance-motion-transfer.md"><strong>Tractor Dance Motion Transfer</strong></a><br>
-<a href="https://x.com/TanLuAI/status/2083109850985468125">@TanLuAI</a> · <a href="./prompts/tractor-dance-motion-transfer.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 4:3 · dance</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm"><img src="./assets/previews/tractor-dance-motion-transfer.webp" alt="Tractor Dance Motion Transfer" width="100%"></a><br><a href="./prompts/tractor-dance-motion-transfer.md"><strong>Tractor Dance Motion Transfer</strong></a><br>
+@TanLuAI · <a href="./prompts/tractor-dance-motion-transfer.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 4:3 · dance</sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -196,30 +295,44 @@ Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline libr
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/poster-0c0c7b1b54fe3799.jpg" alt="A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens" width="100%"></a><br><a href="./prompts/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.md"><strong>A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens</strong></a><br>
-<a href="https://x.com/NexlowX/status/2086925555933540574">@NexlowX</a> · <a href="./prompts/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · vlog</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm"><img src="./assets/previews/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.webp" alt="A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens" width="100%"></a><br><a href="./prompts/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.md"><strong>A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens</strong></a><br>
+@NexlowX · <a href="./prompts/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm">Video</a><br><sub>Seedance 2.5 Baseline · 15s · 16:9 · vlog</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/poster-af8e69dea4dd12a9.jpg" alt="Casual Apartment Tour" width="100%"></a><br><a href="./prompts/casual-apartment-tour.md"><strong>Casual Apartment Tour</strong></a><br>
-<a href="https://x.com/jaynwabueze/status/2083215236157358255">@jaynwabueze</a> · <a href="./prompts/casual-apartment-tour.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm">Video</a><br><sub>Seedance 2.5 Baseline · 29s · 9:16 · vlog</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm"><img src="./assets/previews/casual-apartment-tour.webp" alt="Casual Apartment Tour" width="100%"></a><br><a href="./prompts/casual-apartment-tour.md"><strong>Casual Apartment Tour</strong></a><br>
+@jaynwabueze · <a href="./prompts/casual-apartment-tour.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm">Video</a><br><sub>Seedance 2.5 Baseline · 29s · 9:16 · vlog</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/poster-05f44d2df243a716.jpg" alt="Continue jogging → dumbbells → core → stretching → water → mirror smile." width="100%"></a><br><a href="./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md"><strong>Continue jogging → dumbbells → core → stretching → water → mirror smile.</strong></a><br>
-<a href="https://x.com/ElsaSofia__AI/status/2092207601991999741">@ElsaSofia__AI</a> · <a href="./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm">Video</a><br><sub>Seedance 2.5 Baseline · 45s · 16:9 · vlog</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm"><img src="./assets/previews/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.webp" alt="Continue jogging → dumbbells → core → stretching → water → mirror smile." width="100%"></a><br><a href="./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md"><strong>Continue jogging → dumbbells → core → stretching → water → mirror smile.</strong></a><br>
+@ElsaSofia__AI · <a href="./prompts/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm">Video</a><br><sub>Seedance 2.5 Baseline · 45s · 16:9 · vlog</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/poster-1fd813bd20ea05ef.jpg" alt="Create a 30-second ultra-realistic documentary/home-video of the SAME young" width="100%"></a><br><a href="./prompts/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.md"><strong>Create a 30-second ultra-realistic documentary/home-video of the SAME young</strong></a><br>
-<a href="https://x.com/john_my07/status/2087119362486620321">@john_my07</a> · <a href="./prompts/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · vlog</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm"><img src="./assets/previews/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.webp" alt="Create a 30-second ultra-realistic documentary/home-video of the SAME young" width="100%"></a><br><a href="./prompts/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.md"><strong>Create a 30-second ultra-realistic documentary/home-video of the SAME young</strong></a><br>
+@john_my07 · <a href="./prompts/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · vlog</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/poster-83bb05677df3d10b.jpg" alt="Created on seedance 2.5" width="100%"></a><br><a href="./prompts/created-on-seedance-2-5-543579.md"><strong>Created on seedance 2.5</strong></a><br>
-<a href="https://x.com/nawalsehar/status/2096832969453543579">@nawalsehar</a> · <a href="./prompts/created-on-seedance-2-5-543579.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · vlog</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm"><img src="./assets/previews/created-on-seedance-2-5-543579.webp" alt="Created on seedance 2.5" width="100%"></a><br><a href="./prompts/created-on-seedance-2-5-543579.md"><strong>Created on seedance 2.5</strong></a><br>
+@nawalsehar · <a href="./prompts/created-on-seedance-2-5-543579.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · vlog</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/poster-8900ccfd75d712b7.jpg" alt="CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5" width="100%"></a><br><a href="./prompts/created-this-video-using-gpt-image-2-seedance-2-5-410098.md"><strong>CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5</strong></a><br>
-<a href="https://x.com/AiWithSaira/status/2091753773425410098">@AiWithSaira</a> · <a href="./prompts/created-this-video-using-gpt-image-2-seedance-2-5-410098.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · vlog</sub>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm"><img src="./assets/previews/created-this-video-using-gpt-image-2-seedance-2-5-410098.webp" alt="CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5" width="100%"></a><br><a href="./prompts/created-this-video-using-gpt-image-2-seedance-2-5-410098.md"><strong>CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5</strong></a><br>
+@AiWithSaira · <a href="./prompts/created-this-video-using-gpt-image-2-seedance-2-5-410098.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · vlog</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-318531/video-c393d75ff15e9b69.webm"><img src="./assets/previews/created-with-seedance-2-5-318531.webp" alt="Created with Seedance 2.5" width="100%"></a><br><a href="./prompts/created-with-seedance-2-5-318531.md"><strong>Created with Seedance 2.5</strong></a><br>
+@frametheory058 · <a href="./prompts/created-with-seedance-2-5-318531.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-318531/video-c393d75ff15e9b69.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 9:16 · vlog</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-590940/video-44f9da539be87f0b.webm"><img src="./assets/previews/created-with-seedance-2-5-590940.webp" alt="Created with Seedance 2.5." width="100%"></a><br><a href="./prompts/created-with-seedance-2-5-590940.md"><strong>Created with Seedance 2.5.</strong></a><br>
+@nawalsehar · <a href="./prompts/created-with-seedance-2-5-590940.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-590940/video-44f9da539be87f0b.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · vlog</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-370629/video-d8e2a65382d2378e.webm"><img src="./assets/previews/created-with-seedance-2-5-on-370629.webp" alt="Created with Seedance 2.5 on" width="100%"></a><br><a href="./prompts/created-with-seedance-2-5-on-370629.md"><strong>Created with Seedance 2.5 on</strong></a><br>
+@eshal__ai · <a href="./prompts/created-with-seedance-2-5-on-370629.md">Full prompt</a> · <a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-370629/video-d8e2a65382d2378e.webm">Video</a><br><sub>Seedance 2.5 Baseline · 30s · 16:9 · vlog</sub>
 </td>
 </tr>
 </table>
@@ -232,14 +345,14 @@ Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline libr
 
 ## More BeatAPI Prompt & Coding Galleries
 
-- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline → 3.0 video prompt tracker
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline → 5.6
-- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
-- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints → V9 release tracker
-- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline → Krypton
-- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ source-backed 3D prompts for Blender, Three.js & WebGL
+- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6
+- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — 60 self-hosted Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
+- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker
+- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton
+- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL
 - [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts
 
 ## Credits & License
 
-Every card credits the original creator and links to their primary X post. Repository tooling is MIT-licensed; creator prompts and videos retain their original rights. See [LICENSE.md](./LICENSE.md).
+All previews and videos are self-hosted by BeatAPI with creator handle attribution. Repository tooling is MIT-licensed; creator prompts and media retain their original rights. See [LICENSE.md](./LICENSE.md).

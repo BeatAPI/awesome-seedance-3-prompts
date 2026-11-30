@@ -2,7 +2,7 @@
 
 > 连续身体控制舞蹈测试
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/poster-337e62e08b39fe2a.jpg" alt="Continuous Body-Control Dance Test" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm"><img src="../assets/previews/continuous-body-control-dance-test-900903.webp" alt="Continuous Body-Control Dance Test" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 9:16
 - **Tags:** dance
-- **Creator:** [@noman23761](https://x.com/noman23761/status/2083478189028900903)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm)
+- **Creator Credit:** @noman23761
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/continuous-body-control-dance-test-900903/video-ce32b9dcf44a7daf.webm)
 
 ## Prompt
 
@@ -23,4 +23,4 @@ Every movement is precisely synchronized to the beat. The dancer alternates betw
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

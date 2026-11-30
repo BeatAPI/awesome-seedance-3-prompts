@@ -2,7 +2,7 @@
 
 > 真人双人高速舞蹈练习
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/poster-a10f540f0c9ee14b.jpg" alt="Live-Action Duo Dance Practice" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm"><img src="../assets/previews/live-action-duo-dance-practice.webp" alt="Live-Action Duo Dance Practice" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 9:16
 - **Tags:** dance
-- **Creator:** [@sailorv321](https://x.com/sailorv321/status/2083090842814996920)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm)
+- **Creator Credit:** @sailorv321
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/live-action-duo-dance-practice/video-49b7c335d264fce9.webm)
 
 ## Prompt
 
@@ -193,4 +193,4 @@ Negative Prompt
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

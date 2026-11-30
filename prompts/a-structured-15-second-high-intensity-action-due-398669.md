@@ -1,6 +1,6 @@
 # Action Film Study 398669
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/poster-4865ca414cd619f3.jpg" alt="Action Film Study 398669" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm"><img src="../assets/previews/a-structured-15-second-high-intensity-action-due-398669.webp" alt="Action Film Study 398669" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 15s
 - **Aspect Ratio:** 16:9
 - **Tags:** cinematic-action
-- **Creator:** [@Langby2](https://x.com/Langby2/status/2086494563347398669)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm)
+- **Creator Credit:** @Langby2
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-structured-15-second-high-intensity-action-due-398669/video-0b307f3b0df4248b.webm)
 
 ## Prompt
 
@@ -21,4 +21,4 @@ A structured 15-second high-intensity action duel with explicit hard cuts. [SHOT
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

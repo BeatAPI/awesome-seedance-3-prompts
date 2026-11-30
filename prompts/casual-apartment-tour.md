@@ -2,7 +2,7 @@
 
 > 休闲公寓参观
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/poster-af8e69dea4dd12a9.jpg" alt="Casual Apartment Tour" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm"><img src="../assets/previews/casual-apartment-tour.webp" alt="Casual Apartment Tour" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 29s
 - **Aspect Ratio:** 9:16
 - **Tags:** vlog
-- **Creator:** [@jaynwabueze](https://x.com/jaynwabueze/status/2083215236157358255)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm)
+- **Creator Credit:** @jaynwabueze
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/casual-apartment-tour/video-ffc6a2c4af0c11ee.webm)
 
 ## Prompt
 
@@ -71,4 +71,4 @@ studio lighting, no subtitles, no music.
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

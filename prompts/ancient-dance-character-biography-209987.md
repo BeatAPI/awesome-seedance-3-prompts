@@ -2,7 +2,7 @@
 
 > 古风舞者人物传记
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/poster-708d0c55440def06.jpg" alt="Ancient Dance Character Biography" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm"><img src="../assets/previews/ancient-dance-character-biography-209987.webp" alt="Ancient Dance Character Biography" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 9:16
 - **Tags:** performance
-- **Creator:** [@MrLarus](https://x.com/MrLarus/status/2083558691895209987)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm)
+- **Creator Credit:** @MrLarus
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/ancient-dance-character-biography-209987/video-d5324de181277991.webm)
 
 ## Prompt
 
@@ -66,4 +66,4 @@ Grid 8–9：以主舞女剪影为主
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

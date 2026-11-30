@@ -1,6 +1,6 @@
 # Created with Seedance 2.5
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/poster-edfaca55b2e73133.jpg" alt="Created with Seedance 2.5" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm"><img src="../assets/previews/created-with-seedance-2-5-141060.webp" alt="Created with Seedance 2.5" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 31s
 - **Aspect Ratio:** 16:9
 - **Tags:** animation
-- **Creator:** [@Dheepanratnam](https://x.com/Dheepanratnam/status/2087207404463141060)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm)
+- **Creator Credit:** @Dheepanratnam
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-141060/video-b7fdf0a40fd8d0a4.webm)
 
 ## Prompt
 
@@ -80,4 +80,4 @@ NEGATIVE: no music, no score, no soundtrack, no BGM, no musical instruments, no 
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

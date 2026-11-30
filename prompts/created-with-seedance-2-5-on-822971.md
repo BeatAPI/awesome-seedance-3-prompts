@@ -1,6 +1,6 @@
 # Created with Seedance 2.5 on
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/poster-a9607a2eb380559e.jpg" alt="Created with Seedance 2.5 on" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm"><img src="../assets/previews/created-with-seedance-2-5-on-822971.webp" alt="Created with Seedance 2.5 on" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** animation
-- **Creator:** [@MrDasOnX](https://x.com/MrDasOnX/status/2087099309057822971)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm)
+- **Creator Credit:** @MrDasOnX
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-with-seedance-2-5-on-822971/video-9bc5f48c72d506ac.webm)
 
 ## Prompt
 
@@ -21,4 +21,4 @@ Create a charming 30-second animated cinematic story told as one continuous unin
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

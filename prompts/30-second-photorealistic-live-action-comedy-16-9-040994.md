@@ -1,6 +1,6 @@
 # Anime Film Study 040994
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/poster-2120348cf75c76e6.jpg" alt="Anime Film Study 040994" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm"><img src="../assets/previews/30-second-photorealistic-live-action-comedy-16-9-040994.webp" alt="Anime Film Study 040994" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** animation
-- **Creator:** [@Naiknelofar788](https://x.com/Naiknelofar788/status/2086137358358040994)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm)
+- **Creator Credit:** @Naiknelofar788
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-photorealistic-live-action-comedy-16-9-040994/video-447d537c3de4cdd2.webm)
 
 ## Prompt
 
@@ -41,4 +41,4 @@ NEGATIVE: No subtitles, watermark, readable text, anime, animation, cartoon phys
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

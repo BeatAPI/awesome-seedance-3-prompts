@@ -2,7 +2,7 @@
 
 > 拖拉机舞动作迁移
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/poster-8e5ea10fc88f1b3c.jpg" alt="Tractor Dance Motion Transfer" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm"><img src="../assets/previews/tractor-dance-motion-transfer.webp" alt="Tractor Dance Motion Transfer" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 15s
 - **Aspect Ratio:** 4:3
 - **Tags:** dance
-- **Creator:** [@TanLuAI](https://x.com/TanLuAI/status/2083109850985468125)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm)
+- **Creator Credit:** @TanLuAI
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/tractor-dance-motion-transfer/video-33b0883872d2d85d.webm)
 
 ## Prompt
 
@@ -33,4 +33,4 @@
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

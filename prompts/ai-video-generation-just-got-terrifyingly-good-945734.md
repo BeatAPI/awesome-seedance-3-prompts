@@ -1,6 +1,6 @@
 # Horror Film Study 945734
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/poster-7032c5a8cc002b99.jpg" alt="Horror Film Study 945734" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm"><img src="../assets/previews/ai-video-generation-just-got-terrifyingly-good-945734.webp" alt="Horror Film Study 945734" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** horror
-- **Creator:** [@AIwithSarah_](https://x.com/AIwithSarah_/status/2086301678735945734)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm)
+- **Creator Credit:** @AIwithSarah_
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/ai-video-generation-just-got-terrifyingly-good-945734/video-b3beaebe93abff93.webm)
 
 ## Prompt
 
@@ -27,4 +27,4 @@ The volumetric lighting, the ethereal energy, and the reflections on the wet asp
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

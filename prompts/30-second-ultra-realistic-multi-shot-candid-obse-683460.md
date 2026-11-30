@@ -1,6 +1,6 @@
 # Product Commercial Study 683460
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/poster-851b5825a7348b47.jpg" alt="Product Commercial Study 683460" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm"><img src="../assets/previews/30-second-ultra-realistic-multi-shot-candid-obse-683460.webp" alt="Product Commercial Study 683460" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** brand-film
-- **Creator:** [@Naiknelofar788](https://x.com/Naiknelofar788/status/2086463744314683460)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm)
+- **Creator Credit:** @Naiknelofar788
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-second-ultra-realistic-multi-shot-candid-obse-683460/video-2ae8bcddcd348cca.webm)
 
 ## Prompt
 
@@ -61,4 +61,4 @@ TOTAL SHOTS: 7
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

@@ -1,6 +1,6 @@
 # Action Film Study 229811
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/poster-5669123cb6ec5242.jpg" alt="Action Film Study 229811" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm"><img src="../assets/previews/action-film-study-229811.webp" alt="Action Film Study 229811" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** cinematic-action
-- **Creator:** [@Strength04_X](https://x.com/Strength04_X/status/2084820946595229811)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm)
+- **Creator Credit:** @Strength04_X
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-229811/video-545df238c0cf3cc1.webm)
 
 ## Prompt
 
@@ -38,4 +38,4 @@ AUTHENTICITY PROTOCOL: Realistic emergency response. No explosions. No exaggerat
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

@@ -1,6 +1,6 @@
 # A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/poster-0c0c7b1b54fe3799.jpg" alt="A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm"><img src="../assets/previews/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574.webp" alt="A morning walk. Woman, golden retriever, quiet suburban park. Nothing happens" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 15s
 - **Aspect Ratio:** 16:9
 - **Tags:** vlog
-- **Creator:** [@NexlowX](https://x.com/NexlowX/status/2086925555933540574)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm)
+- **Creator Credit:** @NexlowX
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-morning-walk-woman-golden-retriever-quiet-suburban-park-nothing-540574/video-82b4a8485bb8e24c.webm)
 
 ## Prompt
 
@@ -49,4 +49,4 @@ Seedance 2.5 handled it clean. The tech isn't the limiting factor anymore, askin
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

@@ -1,6 +1,6 @@
 # 5 minutes a day. Just for you.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/poster-82cbb7ccdbe497bb.jpg" alt="5 minutes a day. Just for you." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm"><img src="../assets/previews/5-minutes-a-day-just-for-you-019376.webp" alt="5 minutes a day. Just for you." width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 33s
 - **Aspect Ratio:** 16:9
 - **Tags:** brand-film
-- **Creator:** [@HeyZoyaKhan](https://x.com/HeyZoyaKhan/status/2086797158125019376)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm)
+- **Creator Credit:** @HeyZoyaKhan
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/5-minutes-a-day-just-for-you-019376/video-684e2b5cdbc40431.webm)
 
 ## Prompt
 
@@ -89,4 +89,4 @@ Final text:
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

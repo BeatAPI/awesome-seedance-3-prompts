@@ -1,6 +1,6 @@
 # Created on seedance 2.5
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/poster-83bb05677df3d10b.jpg" alt="Created on seedance 2.5" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm"><img src="../assets/previews/created-on-seedance-2-5-543579.webp" alt="Created on seedance 2.5" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** vlog
-- **Creator:** [@nawalsehar](https://x.com/nawalsehar/status/2096832969453543579)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm)
+- **Creator Credit:** @nawalsehar
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-on-seedance-2-5-543579/video-b547c933a60bc9de.webm)
 
 ## Prompt
 
@@ -25,4 +25,4 @@ Modern 2026 cinematic coming-of-age style, natural American English dialogue, re
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

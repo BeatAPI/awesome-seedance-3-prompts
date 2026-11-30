@@ -1,6 +1,6 @@
 # CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/poster-8900ccfd75d712b7.jpg" alt="CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm"><img src="../assets/previews/created-this-video-using-gpt-image-2-seedance-2-5-410098.webp" alt="CREATED THIS VIDEO USING GPT IMAGE 2 + SEEDANCE 2.5" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** vlog
-- **Creator:** [@AiWithSaira](https://x.com/AiWithSaira/status/2091753773425410098)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm)
+- **Creator Credit:** @AiWithSaira
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/created-this-video-using-gpt-image-2-seedance-2-5-410098/video-d30323390a17079d.webm)
 
 ## Prompt
 
@@ -321,4 +321,4 @@ No watermark.
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

@@ -2,7 +2,7 @@
 
 > 1977 波士顿丧尸爆发
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/poster-f0d31fc5ec796d47.jpg" alt="1977 Boston Zombie Outbreak" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm"><img src="../assets/previews/1977-boston-zombie-outbreak.webp" alt="1977 Boston Zombie Outbreak" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** cinematic-story
-- **Creator:** [@Bou_bee](https://x.com/Bou_bee/status/2083092357248106686)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm)
+- **Creator Credit:** @Bou_bee
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/1977-boston-zombie-outbreak/video-f187c0447e900cb8.webm)
 
 ## Prompt
 
@@ -43,4 +43,4 @@ Authentic 1977 American cinema. Rich foreground, midground and background storyt
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

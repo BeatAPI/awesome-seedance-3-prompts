@@ -1,6 +1,6 @@
 # Cleopatra by .🪎
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/poster-a7dca5e4a66a1972.jpg" alt="Cleopatra by .🪎" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm"><img src="../assets/previews/cleopatra-by-540828.webp" alt="Cleopatra by .🪎" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** fantasy
-- **Creator:** [@VeraVCreates](https://x.com/VeraVCreates/status/2083758894770540828)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm)
+- **Creator Credit:** @VeraVCreates
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/video-148a664d1d6d89d8.webm)
 
 ## Prompt
 
@@ -42,4 +42,4 @@ Grand historical scale, grounded realism, emotionally restrained acting, physica
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

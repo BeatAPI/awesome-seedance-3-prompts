@@ -2,7 +2,7 @@
 
 > 1970 年代地中海女性纪录片
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/poster-fbf5658f7edc5e8b.jpg" alt="1970s Mediterranean Woman Documentary" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm"><img src="../assets/previews/1970s-mediterranean-woman-documentary-685471.webp" alt="1970s Mediterranean Woman Documentary" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 15s
 - **Aspect Ratio:** 9:16
 - **Tags:** documentary
-- **Creator:** [@hey_am_cherry](https://x.com/hey_am_cherry/status/2083561941004685471)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm)
+- **Creator Credit:** @hey_am_cherry
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/1970s-mediterranean-woman-documentary-685471/video-17bdf822c7c08f99.webm)
 
 ## Prompt
 
@@ -39,4 +39,4 @@ Ultra-photorealistic vintage documentary, authentic analog exposure, realistic h
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

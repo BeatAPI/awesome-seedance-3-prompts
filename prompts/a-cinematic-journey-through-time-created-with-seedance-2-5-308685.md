@@ -1,6 +1,6 @@
 # A cinematic journey through time, created with Seedance 2.5.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/poster-bd50d37ef58d0f76.jpg" alt="A cinematic journey through time, created with Seedance 2.5." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm"><img src="../assets/previews/a-cinematic-journey-through-time-created-with-seedance-2-5-308685.webp" alt="A cinematic journey through time, created with Seedance 2.5." width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** music-video
-- **Creator:** [@RuzainaMeer](https://x.com/RuzainaMeer/status/2096837494000308685)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm)
+- **Creator Credit:** @RuzainaMeer
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-cinematic-journey-through-time-created-with-seedance-2-5-308685/video-328ef7c7380321e1.webm)
 
 ## Prompt
 
@@ -29,4 +29,4 @@ Use continuous cinematic camera movement, seamless transitions through time and 
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

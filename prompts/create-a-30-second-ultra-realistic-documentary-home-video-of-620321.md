@@ -1,6 +1,6 @@
 # Create a 30-second ultra-realistic documentary/home-video of the SAME young
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/poster-1fd813bd20ea05ef.jpg" alt="Create a 30-second ultra-realistic documentary/home-video of the SAME young" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm"><img src="../assets/previews/create-a-30-second-ultra-realistic-documentary-home-video-of-620321.webp" alt="Create a 30-second ultra-realistic documentary/home-video of the SAME young" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** vlog
-- **Creator:** [@john_my07](https://x.com/john_my07/status/2087119362486620321)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm)
+- **Creator Credit:** @john_my07
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/create-a-30-second-ultra-realistic-documentary-home-video-of-620321/video-b51bdf9fed1d559e.webm)
 
 ## Prompt
 
@@ -51,4 +51,4 @@ Goal: One continuous-feeling forgotten early-2000s Korean home video: warm, cand
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

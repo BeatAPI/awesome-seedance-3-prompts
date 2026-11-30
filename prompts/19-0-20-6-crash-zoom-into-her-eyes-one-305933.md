@@ -1,6 +1,6 @@
 # 19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/poster-cc7ad45ad226af33.jpg" alt="19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm"><img src="../assets/previews/19-0-20-6-crash-zoom-into-her-eyes-one-305933.webp" alt="19.0-20.6 Crash zoom into her eyes; one brow lifts a millimetre." width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** animation
-- **Creator:** [@Dheepanratnam](https://x.com/Dheepanratnam/status/2087052653549305933)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm)
+- **Creator Credit:** @Dheepanratnam
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/19-0-20-6-crash-zoom-into-her-eyes-one-305933/video-d192ecd33f0bf72f.webm)
 
 ## Prompt
 
@@ -56,4 +56,4 @@ NEGATIVE: no text, no lettering, no watermark, no photorealism, no PBR gloss, no
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

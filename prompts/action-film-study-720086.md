@@ -1,6 +1,6 @@
 # Action Film Study 720086
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/poster-adf0c60a33803083.jpg" alt="Action Film Study 720086" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm"><img src="../assets/previews/action-film-study-720086.webp" alt="Action Film Study 720086" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** cinematic-action
-- **Creator:** [@Strength04_X](https://x.com/Strength04_X/status/2086040562583720086)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm)
+- **Creator Credit:** @Strength04_X
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-720086/video-fe0a610bd8c90ebf.webm)
 
 ## Prompt
 
@@ -40,4 +40,4 @@ BROADCAST REALISM: Fast, kinetic, imperfect framing due to running camera operat
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

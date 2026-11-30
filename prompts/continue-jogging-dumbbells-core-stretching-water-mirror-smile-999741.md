@@ -1,6 +1,6 @@
 # Continue jogging → dumbbells → core → stretching → water → mirror smile.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/poster-05f44d2df243a716.jpg" alt="Continue jogging → dumbbells → core → stretching → water → mirror smile." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm"><img src="../assets/previews/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741.webp" alt="Continue jogging → dumbbells → core → stretching → water → mirror smile." width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 45s
 - **Aspect Ratio:** 16:9
 - **Tags:** vlog
-- **Creator:** [@ElsaSofia__AI](https://x.com/ElsaSofia__AI/status/2092207601991999741)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm)
+- **Creator Credit:** @ElsaSofia__AI
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/continue-jogging-dumbbells-core-stretching-water-mirror-smile-999741/video-1575efe766a87a46.webm)
 
 ## Prompt
 
@@ -468,4 +468,4 @@ Continue jogging → dumbbells → core → stretching → water → mirror smil
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

@@ -2,7 +2,7 @@
 
 > 孩子与巨龙的野餐混战
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/poster-3c2a5097f6d53590.jpg" alt="Children and Dragons Picnic Chaos" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm"><img src="../assets/previews/children-and-dragons-picnic-chaos-175096.webp" alt="Children and Dragons Picnic Chaos" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 15s
 - **Aspect Ratio:** 16:9
 - **Tags:** animation
-- **Creator:** [@AiMeowing](https://x.com/AiMeowing/status/2083516822054175096)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm)
+- **Creator Credit:** @AiMeowing
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/children-and-dragons-picnic-chaos-175096/video-9ba2f4f7b5730c0b.webm)
 
 ## Prompt
 
@@ -47,4 +47,4 @@ Now completely full, the dragons happily fly back through sunset clouds carrying
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

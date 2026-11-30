@@ -2,7 +2,7 @@
 
 > 塞莱斯蒂亚浮空魔法城
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/poster-a58bb10119d6eee8.jpg" alt="Celestia Floating Magic City" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm"><img src="../assets/previews/celestia-floating-magic-city.webp" alt="Celestia Floating Magic City" width="720" /></a>
 
 ## Metadata
 
@@ -12,8 +12,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 4:3
 - **Tags:** fantasy
-- **Creator:** [@kantakanta1233](https://x.com/kantakanta1233/status/2083291892163506584)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm)
+- **Creator Credit:** @kantakanta1233
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/celestia-floating-magic-city/video-3d478d420944a020.webm)
 
 ## Prompt
 
@@ -142,4 +142,4 @@ SFX：
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

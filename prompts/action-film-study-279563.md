@@ -1,6 +1,6 @@
 # Action Film Study 279563
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/poster-350c70ab73dc15f6.jpg" alt="Action Film Study 279563" width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm"><img src="../assets/previews/action-film-study-279563.webp" alt="Action Film Study 279563" width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 15s
 - **Aspect Ratio:** 16:9
 - **Tags:** cinematic-action
-- **Creator:** [@doctorwasif](https://x.com/doctorwasif/status/2085224480155279563)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm)
+- **Creator Credit:** @doctorwasif
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/action-film-study-279563/video-d074514740343214.webm)
 
 ## Prompt
 
@@ -39,4 +39,4 @@ Close-up before performing. VO: "That version of me started everything."
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

@@ -1,6 +1,6 @@
 # A 15-seconds Time-Warp Disaster Created using Seedance 2.5.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/poster-31e8e10f9afbf68d.jpg" alt="A 15-seconds Time-Warp Disaster Created using Seedance 2.5." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm"><img src="../assets/previews/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538.webp" alt="A 15-seconds Time-Warp Disaster Created using Seedance 2.5." width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 15s
 - **Aspect Ratio:** 16:9
 - **Tags:** music-video
-- **Creator:** [@IsabellaHan_](https://x.com/IsabellaHan_/status/2086853253791195538)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm)
+- **Creator Credit:** @IsabellaHan_
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/a-15-seconds-time-warp-disaster-created-using-seedance-2-195538/video-dcdb3ffacda1270a.webm)
 
 ## Prompt
 
@@ -105,4 +105,4 @@ No music, subtitles, narration, logos, or on-screen text. 16:9.
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

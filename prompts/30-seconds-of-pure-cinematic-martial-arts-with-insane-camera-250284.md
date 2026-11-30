@@ -1,6 +1,6 @@
 # 30 seconds of pure cinematic martial arts with insane camera work.
 
-<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm"><img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/poster-db12e244e7becd01.jpg" alt="30 seconds of pure cinematic martial arts with insane camera work." width="720" /></a>
+<a href="https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm"><img src="../assets/previews/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284.webp" alt="30 seconds of pure cinematic martial arts with insane camera work." width="720" /></a>
 
 ## Metadata
 
@@ -10,8 +10,8 @@
 - **Duration:** 30s
 - **Aspect Ratio:** 16:9
 - **Tags:** music-video
-- **Creator:** [@CharaspowerAI](https://x.com/CharaspowerAI/status/2086830115527250284)
-- **Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm)
+- **Creator Credit:** @CharaspowerAI
+- **BeatAPI Video:** [Watch WebM](https://media.beatapi.io/prompt-gallery/seedance-2-5/30-seconds-of-pure-cinematic-martial-arts-with-insane-camera-250284/video-34650623c3e9dcc3.webm)
 
 ## Prompt
 
@@ -34,4 +34,4 @@ Photorealistic martial-arts blockbuster, anamorphic cinematography, high-contras
 
 ---
 
-Curated by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
