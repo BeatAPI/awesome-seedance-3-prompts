@@ -1,0 +1,142 @@
+{
+  "repoName": "awesome-seedance-3-prompts",
+  "name": "Awesome Seedance 3.0 Prompts",
+  "primaryCtaUrl": "https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
+  "categories": [
+    {
+      "id": "stories-films",
+      "en": "Stories & Films",
+      "zh": "剧情与短片"
+    },
+    {
+      "id": "action-fantasy",
+      "en": "Action, Anime & Fantasy",
+      "zh": "动作、动画与奇幻"
+    },
+    {
+      "id": "ads-products",
+      "en": "Ads, Fashion & Products",
+      "zh": "广告、时尚与产品"
+    },
+    {
+      "id": "music-performance",
+      "en": "Music & Performance",
+      "zh": "音乐与舞台"
+    },
+    {
+      "id": "vlog-social",
+      "en": "Vlog, UGC & Social",
+      "zh": "Vlog、UGC 与社媒"
+    }
+  ],
+  "en": {
+    "title": "Awesome Seedance 3.0 Prompts",
+    "tagline": "Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline library — playable WebM clips, structured multi-shot prompts, and creator attribution by [BeatAPI](https://beatapi.io).",
+    "statusBadge": "Pre-Release Tracker · Seedance 2.5 Baseline Ready for Day-1 Seedance 3.0 Upgrades",
+    "statusNote": "ByteDance has not officially published Seedance 3.0 API IDs yet (community reports point to late December 2026, coinciding with Volcano Engine Winter FORCE Conference on Dec 16–18, 2026). All 36 playable examples below are **verified Seedance 2.5 baselines** curated for immediate Day-1 `v2.5 vs v3.0` side-by-side testing. Star this repo to follow Day-1 3.0 prompts.",
+    "ctaLinks": [
+      {
+        "label": "Use Seedance 2.5 via BeatAPI",
+        "url": "https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts"
+      },
+      {
+        "label": "Browse 330+ Live 2.5 Gallery",
+        "url": "https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts"
+      },
+      {
+        "label": "Full JSON Catalog",
+        "url": "./data/cases.json"
+      },
+      {
+        "label": "Submit a Prompt",
+        "url": "https://github.com/BeatAPI/awesome-seedance-3-prompts/issues/new?template=prompt.yml"
+      }
+    ],
+    "trackerTable": {
+      "heading": "Seedance 3.0 Release & Spec Watchlist",
+      "headers": [
+        "Signal",
+        "Current Status (as of 2026-11-30)",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Official production model",
+          "Seedance 2.5 / 2.5 Flash (live on BeatAPI)",
+          "Up to 30s single-take, multimodal references, native audio"
+        ],
+        [
+          "Upcoming catalyst",
+          "Volcano Engine Winter FORCE (Dec 16–18, 2026)",
+          "Seedance 2.5 launched at June 2026 FORCE; Dec conference is the key watch window"
+        ],
+        [
+          "Seedance 3.0 status",
+          "Community rumor (unconfirmed by ByteDance)",
+          "All baseline prompts here are labeled Seedance 2.5 until official 3.0 verification"
+        ]
+      ]
+    },
+    "howToUse": [
+      "Click any thumbnail to watch the BeatAPI-hosted WebM video, or open **Full prompt** to copy the shot-by-shot blueprint.",
+      "Run the baseline prompt today on [BeatAPI Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) or [Generator](https://beatapi.io/generator).",
+      "When Seedance 3.0 ships, we will rerun top baseline prompts side-by-side (`2.5 vs 3.0`) and add verified 3.0-native cases at the top of this gallery."
+    ],
+    "credits": "Every card credits the original creator and links to their primary X post. Repository tooling is MIT-licensed; creator prompts and videos retain their original rights. See [LICENSE.md](./LICENSE.md)."
+  },
+  "zh": {
+    "title": "Awesome Seedance 3.0 Prompts（中文版）",
+    "tagline": "由 [BeatAPI](https://beatapi.io) 维护的 **Seedance 3.0** 视频提示词追踪库与 **Seedance 2.5** 高质量基线画廊——提供可播放 WebM 样片、分镜结构提示词与原作者署名。",
+    "statusBadge": "预发布追踪中 · 先收录 Seedance 2.5 核验基线，3.0 官宣当天直接做同 Prompt 对比升级",
+    "statusNote": "截至 2026-11-30，字节跳动官方尚未正式发布 Seedance 3.0 API ID（社区热传 12 月底上线，且 **2026 火山引擎冬季 FORCE 原动力大会已定档 12 月 16–18 日**）。下方 36 条可播放样片均明确标注为 **Seedance 2.5 核验基线**，供 3.0 上线首日直接做 `2.5 vs 3.0` 同提示词实测对照。欢迎 Star 蹲守首发更新。",
+    "ctaLinks": [
+      {
+        "label": "通过 BeatAPI 调用 Seedance 2.5 API",
+        "url": "https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts"
+      },
+      {
+        "label": "浏览 330+ 条 2.5 在线画廊",
+        "url": "https://beatapi.io/zh/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts"
+      },
+      {
+        "label": "JSON 数据源",
+        "url": "./data/cases.json"
+      },
+      {
+        "label": "投稿案例",
+        "url": "https://github.com/BeatAPI/awesome-seedance-3-prompts/issues/new?template=prompt.yml"
+      }
+    ],
+    "trackerTable": {
+      "heading": "Seedance 3.0 动态与时间节点追踪",
+      "headers": [
+        "追踪项",
+        "当前真实状态（2026-11-30）",
+        "说明"
+      ],
+      "rows": [
+        [
+          "官方现役主力",
+          "Seedance 2.5 / 2.5 Flash（BeatAPI 已上线）",
+          "支持 30 秒长镜头、多模态参考与原生音画同步"
+        ],
+        [
+          "近期核心时间窗口",
+          "火山引擎冬季 FORCE 大会（2026-12-16 ~ 18）",
+          "上代 Seedance 2.5 正是在今年 6 月 FORCE 大会发布"
+        ],
+        [
+          "Seedance 3.0 状态",
+          "社区强传闻（官方尚未官宣）",
+          "本库在官方确认前严格标注基线版本，绝不冒充 3.0 实测"
+        ]
+      ]
+    },
+    "howToUse": [
+      "点击任意预览图可直接播放 BeatAPI 托管的 WebM 样片，点击 **完整提示词** 可复制结构化分镜 Prompt。",
+      "现在就可以通过 [BeatAPI Seedance 2.5 API](https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) 或在线工作台一键复现。",
+      "Seedance 3.0 正式上线当天，我们将用同一批基线 Prompt 跑出 `2.5 vs 3.0` 并排对比，并第一时间更新到首屏。"
+    ],
+    "credits": "每条案例均署名原作者并链接至原始帖子。仓库脚本与结构采用 MIT 协议，创作者提示词与视频版权归原作者所有，详见 [LICENSE.md](./LICENSE.md)。"
+  }
+}
