@@ -345,6 +345,7 @@ Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline libr
 
 ## More BeatAPI Prompt & Coding Galleries
 
+- [Seedance 2.6 partner teaser tracker](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) — compare the 45-second, 70-reference teaser with live HappyWan and Seedance 2.5 baselines.
 - [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts
 - [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6
 - [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — 60 self-hosted Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
