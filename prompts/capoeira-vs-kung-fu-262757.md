@@ -53,4 +53,4 @@ img2  定义对手卡波耶拉武者——仅使用其面部、体格、项链�
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

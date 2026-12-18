@@ -57,4 +57,4 @@ She gives the camera a small wave before ending the recording.
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
