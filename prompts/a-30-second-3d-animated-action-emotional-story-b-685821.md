@@ -40,4 +40,4 @@ Prompt & character details...👇
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts) · [Back to gallery](../README.md)

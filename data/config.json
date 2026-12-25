@@ -1,8 +1,8 @@
 {
   "repoName": "awesome-seedance-3-prompts",
   "name": "Awesome Seedance 3.0 Prompts",
-  "primaryCtaUrl": "https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
-  "primaryCtaUrlZh": "https://beatapi.io/zh/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
+  "primaryCtaUrl": "https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts",
+  "primaryCtaUrlZh": "https://beatapi.io/zh/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts",
   "heroMediaUrl": "./assets/readme-hero.webp",
   "categories": [
     {
@@ -33,32 +33,32 @@
   ],
   "en": {
     "title": "Awesome Seedance 3.0 Prompts",
-    "tagline": "Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline library — playable WebM clips, structured multi-shot prompts, and creator attribution by [BeatAPI](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts).",
+    "tagline": "Curated **Seedance 3.0** video prompt tracker and **Seedance 2.5** baseline library — playable WebM clips, structured multi-shot prompts, and creator attribution by [BeatAPI](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts).",
     "statusBadge": "Pre-Release Tracker · Seedance 2.5 Baseline Ready for Day-1 Seedance 3.0 Upgrades",
     "statusNote": "ByteDance has not officially published Seedance 3.0 API IDs yet (community reports point to late December 2026, coinciding with Volcano Engine Winter FORCE Conference on Dec 16–18, 2026). All 60 playable examples above are **verified BeatAPI-hosted Seedance 2.5 baselines** curated for immediate Day-1 `v2.5 vs v3.0` side-by-side testing.",
     "ctaLinks": [
       {
         "label": "Seedance 2.6 API",
-        "url": "https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
+        "url": "https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts",
         "bold": true
       },
       {
         "label": "Seedance 2.5 API",
-        "url": "https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
+        "url": "https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts",
         "bold": true
       },
       {
         "label": "Live 2.5 Gallery",
-        "url": "https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
+        "url": "https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts",
         "bold": true
       },
       {
         "label": "Pricing",
-        "url": "https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts"
+        "url": "https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts"
       },
       {
         "label": "API Docs",
-        "url": "https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts"
+        "url": "https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts"
       },
       {
         "label": "All 60 Prompts",
@@ -92,39 +92,39 @@
     },
     "howToUse": [
       "Click any thumbnail above to watch the BeatAPI-hosted WebM video, or open **Prompt** to copy the shot-by-shot blueprint.",
-      "Run the baseline prompt today on [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts), [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts), or [Generator](https://beatapi.io/generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts).",
+      "Run the baseline prompt today on [BeatAPI Seedance 2.6 API](https://beatapi.io/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts), [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts), or [Generator](https://beatapi.io/generator?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts).",
       "When Seedance 3.0 ships, we will rerun top baseline prompts side-by-side (`2.5 vs 3.0`) and add verified 3.0-native cases at the top of this gallery."
     ],
     "credits": "All previews and videos are self-hosted by BeatAPI with creator handle attribution. Repository tooling is MIT-licensed; creator prompts and media retain their original rights. See [LICENSE.md](./LICENSE.md)."
   },
   "zh": {
     "title": "Awesome Seedance 3.0 Prompts（中文版）",
-    "tagline": "由 [BeatAPI](https://beatapi.io/zh/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) 维护的 **Seedance 3.0** 视频提示词追踪库与 **Seedance 2.5** 高质量基线画廊——提供可播放 WebM 样片、分镜结构提示词与原作者署名。",
+    "tagline": "由 [BeatAPI](https://beatapi.io/zh/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts) 维护的 **Seedance 3.0** 视频提示词追踪库与 **Seedance 2.5** 高质量基线画廊——提供可播放 WebM 样片、分镜结构提示词与原作者署名。",
     "statusBadge": "预发布追踪中 · 先收录 Seedance 2.5 核验基线，3.0 官宣当天直接做同 Prompt 对比升级",
     "statusNote": "截至 2026-11-30，字节跳动官方尚未正式发布 Seedance 3.0 API ID（社区热传 12 月底上线，且 **2026 火山引擎冬季 FORCE 原动力大会已定档 12 月 16–18 日**）。上方 60 条可播放样片全部自托管于本库与 BeatAPI 媒体库，并明确标注为 **Seedance 2.5 核验基线**，供 3.0 发布当天直接做 `2.5 vs 3.0` 同提示词对比。",
     "ctaLinks": [
       {
         "label": "Seedance 2.6 API",
-        "url": "https://beatapi.io/zh/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
+        "url": "https://beatapi.io/zh/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts",
         "bold": true
       },
       {
         "label": "Seedance 2.5 API",
-        "url": "https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
+        "url": "https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts",
         "bold": true
       },
       {
         "label": "2.5 在线画廊",
-        "url": "https://beatapi.io/zh/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts",
+        "url": "https://beatapi.io/zh/seedance-2-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts",
         "bold": true
       },
       {
         "label": "实时定价",
-        "url": "https://beatapi.io/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts"
+        "url": "https://beatapi.io/zh/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts"
       },
       {
         "label": "API 文档",
-        "url": "https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts"
+        "url": "https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts"
       },
       {
         "label": "全部 60 条提示词",
@@ -158,7 +158,7 @@
     },
     "howToUse": [
       "点击上方任意预览图可直接播放 BeatAPI 托管的 WebM 样片，点击 **提示词** 可复制结构化分镜 Prompt。",
-      "现在就可以通过 [BeatAPI Seedance 2.6 API](https://beatapi.io/zh/seedance-2.6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) 或 [Seedance 2.5 API](https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-seedance-3-prompts) 一键复现。",
+      "现在就可以通过 [BeatAPI Seedance 2.6 API](https://beatapi.io/zh/seedance-2.6-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts) 或 [Seedance 2.5 API](https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-seedance-3-prompts) 一键复现。",
       "Seedance 3.0 正式上线当天，我们将用同一批基线 Prompt 跑出 `2.5 vs 3.0` 并排对比，并第一时间更新到首屏。"
     ],
     "credits": "所有预览图与视频均由 BeatAPI 自托管并保留创作者署名。仓库脚本采用 MIT 协议，创作者作品版权归原作者所有，详见 [LICENSE.md](./LICENSE.md)。"
